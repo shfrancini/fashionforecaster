@@ -1,0 +1,101 @@
+{
+  "study_id": "us_directions",
+  "collection": "US fashion direction searches",
+  "location": "United States",
+  "n_person_instances": null,
+  "n_months": 265,
+  "first_month": "2004-01-01",
+  "last_month": "2026-01-01",
+  "definitions": [
+    {
+      "id": "us_directions:couture",
+      "attribute": "fashion_directions",
+      "category": "Couture",
+      "weight": 0.16666666666666666,
+      "cohort": "us_directions",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.0,
+      "censored_fraction": 0.0
+    },
+    {
+      "id": "us_directions:discount_fashion",
+      "attribute": "fashion_directions",
+      "category": "Discount Fashion",
+      "weight": 0.16666666666666666,
+      "cohort": "us_directions",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.0,
+      "censored_fraction": 0.0
+    },
+    {
+      "id": "us_directions:fast_fashion",
+      "attribute": "fashion_directions",
+      "category": "Fast Fashion",
+      "weight": 0.16666666666666666,
+      "cohort": "us_directions",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.0830188679245283,
+      "censored_fraction": 0.0
+    },
+    {
+      "id": "us_directions:luxury_fashion",
+      "attribute": "fashion_directions",
+      "category": "Luxury Fashion",
+      "weight": 0.16666666666666666,
+      "cohort": "us_directions",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.018867924528301886,
+      "censored_fraction": 0.0
+    },
+    {
+      "id": "us_directions:secondhand_fashion",
+      "attribute": "fashion_directions",
+      "category": "Secondhand Fashion",
+      "weight": 0.16666666666666666,
+      "cohort": "us_directions",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.8716981132075472,
+      "censored_fraction": 0.0
+    },
+    {
+      "id": "us_directions:sustainable_fashion",
+      "attribute": "fashion_directions",
+      "category": "Sustainable Fashion",
+      "weight": 0.16666666666666666,
+      "cohort": "us_directions",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.23018867924528302,
+      "censored_fraction": 0.0
+    }
+  ],
+  "measurement": "Google Trends relative search index, not outfit prevalence, absolute volume or sales. Independently exported requests have different scaling.",
+  "context_names": {
+    "unemployment_pct": "US unemployment",
+    "inflation_yoy_pct": "US inflation",
+    "us_policy_uncertainty": "US economic policy uncertainty",
+    "trade_policy_uncertainty": "US trade policy uncertainty",
+    "geopolitical_risk": "Global geopolitical risk"
+  },
+  "validation_start": "2018-01-01",
+  "validation_end": "2020-12-01",
+  "test_start": "2021-01-01",
+  "original_research": "https://trends.google.com/trends/",
+  "limits": [
+    "Final export month excluded conservatively for downloaded exports; user export excludes current/incomplete December 2026.",
+    "Historical exports normalized over their full collection windows; retrospective validation, not archived real-time Trends vintages.",
+    "Reported <1 values represented by 0.5; censored fractions retained. Zeros can reflect insufficient search volume.",
+    "Source exports are attributed public academic/project mirrors; collection not independently repeated."
+  ]
+}

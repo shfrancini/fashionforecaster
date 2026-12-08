@@ -1,0 +1,71 @@
+{
+  "assembled_at_utc": "2026-12-03T22:25:12.866111+00:00",
+  "rows": 275,
+  "first_month": "2004-01-01",
+  "last_month": "2026-11-01",
+  "missing_by_column": {
+    "unemployment_pct": 2,
+    "cpi_index": 2,
+    "news_policy_uncertainty": 0,
+    "trade_policy_uncertainty": 1,
+    "geopolitical_risk": 0,
+    "geopolitical_threats": 0,
+    "geopolitical_acts": 0,
+    "us_geopolitical_risk": 0,
+    "inflation_yoy_pct": 3
+  },
+  "forecast_ready": false,
+  "warning": "Latest-vintage observation-month data. Publication dates, historical vintages, and Google Trends scaling must be addressed before real-time backtest claims.",
+  "sources": [
+    {
+      "file": "data/raw/UNRATE.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+      "retrieved_at_utc": "2026-12-03T22:22:00.384836+00:00",
+      "sha256": "fb669461abc34e00324b940be6bad1c7f89117652f28587196a7b8bf4a9f56a1",
+      "bytes": 14226,
+      "rows": 946,
+      "first_month": "1948-01-01",
+      "last_month": "2026-10-01"
+    },
+    {
+      "file": "data/raw/CPIAUCSL.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+      "retrieved_at_utc": "2026-12-03T22:22:00.072829+00:00",
+      "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
+      "bytes": 17782,
+      "rows": 958,
+      "first_month": "1947-01-01",
+      "last_month": "2026-10-01"
+    },
+    {
+      "file": "data/raw/USEPUNEWSINDXM.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USEPUNEWSINDXM",
+      "retrieved_at_utc": "2026-12-03T22:22:01.477206+00:00",
+      "sha256": "54224e190f9246e14aadce9eac57b9c920c26a864c1bcb60cca7d19bb933f59e",
+      "bytes": 31035,
+      "rows": 1523,
+      "first_month": "1900-01-01",
+      "last_month": "2026-11-01"
+    },
+    {
+      "file": "data/raw/EPUTRADE.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EPUTRADE",
+      "retrieved_at_utc": "2026-12-03T22:22:00.452513+00:00",
+      "sha256": "fd6a753ba549d89f7b79db81dc96dd990198de96687d0f365095ba7cd6bb794e",
+      "bytes": 15293,
+      "rows": 502,
+      "first_month": "1985-01-01",
+      "last_month": "2026-10-01"
+    },
+    {
+      "file": "data/raw/data_gpr_export.xls",
+      "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_export.xls",
+      "retrieved_at_utc": "2026-12-03T22:22:06.375359+00:00",
+      "sha256": "6d462580c261423e5d970bb70b2e2873df885235a3a7bf2b03ce1497146faf0b",
+      "bytes": 2720256,
+      "rows": 1523,
+      "first_month": "1900-01-01",
+      "last_month": "2026-11-01"
+    }
+  ]
+}

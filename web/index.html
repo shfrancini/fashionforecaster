@@ -1,0 +1,663 @@
+<!doctype html>
+<!-- AI-assisted implementation; see ATTRIBUTION.md. -->
+<!-- research interface; see ATTRIBUTION.md. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fashion Forecaster — Start here</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="broad-styles.css" />
+    <script type="module" src="unified-styles.js"></script>
+    <script type="module" src="broad-nav.js"></script>
+    <script type="module" src="broad-chat.js"></script>
+  </head>
+  <body data-page="start">
+    <aside class="sidebar">
+      <a class="brand" href="#start" aria-label="Fashion Forecaster"
+        ><svg class="brand-emblem" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="12" fill="#edf1f7" />
+          <path
+            d="m10 33 9-10 8 5 11-15m-9 0h9v9"
+            fill="none"
+            stroke="#233b5d"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="m14 9 1.3 3.7L19 14l-3.7 1.3L14 19l-1.3-3.7L9 14l3.7-1.3Z"
+            fill="#78899e"
+          /></svg
+        ><span class="brand-wordmark"
+          ><span>Fashion</span><span>Forecaster</span></span
+        ></a
+      >
+    </aside>
+    <div class="workspace">
+      <div class="page-tabs-wrap">
+        <nav class="page-tabs" aria-label="Main navigation">
+          <a href="#start" data-broad-page="start">Start here</a
+          ><a href="#outlook" data-broad-page="outlook"
+            ><span>01</span>Forecasts</a
+          ><a href="#about" data-broad-page="about"
+            ><span>05</span>About the data</a
+          >
+        </nav>
+      </div>
+      <main class="broad-main" id="main" tabindex="-1">
+        <a class="skip-link" href="#outlook">Skip to forecasts</a>
+        <h1 id="broad-view-title">Fashion Forecaster</h1>
+        <p id="broad-view-intro" class="broad-intro">
+          Explore how fashion changes over time – and test whether economic and
+          geopolitical data help predict those changes.
+        </p>
+        <p id="broad-status" role="status">Loading saved experiment results…</p>
+
+        <section
+          id="start"
+          class="broad-page welcome-page"
+          aria-label="Introduction"
+        >
+          <section class="welcome-readings">
+            <h2>Explore fashion with evidence</h2>
+            <p>
+              For students, researchers, and fashion enthusiasts: investigate
+              how styles change, test predictions against recorded outcomes, and
+              ask questions about the results.
+            </p>
+            <p>
+              Choose from 11 US search histories and 46 clothing features in
+              photographs. Search data cover selected topics; not every photo
+              category has a matching search series.
+            </p>
+          </section>
+          <div class="guiding-questions">
+            <article>
+              <p class="question-number">01 · HISTORY</p>
+              <h2>How has interest in a style changed?</h2>
+              <p>
+                Explore how fashion searches and clothing features in
+                photographs change over time.
+              </p>
+            </article>
+            <article>
+              <p class="question-number">02 · FORECASTS</p>
+              <h2>What’s trending next?</h2>
+              <p>
+                Choose a recorded month, predict one or three months ahead, and
+                reveal the actual result when available.
+              </p>
+            </article>
+            <article>
+              <p class="question-number">03 · CORRELATION</p>
+              <h2>Do fashion and world conditions move together?</h2>
+              <p>
+                Find the largest associations, then check seasonal patterns,
+                consistency over time, and multiple comparisons.
+              </p>
+            </article>
+            <article>
+              <p class="question-number">04 · PREDICTIVE VALUE</p>
+              <h2>Does world context improve predictions?</h2>
+              <p>
+                Test whether adding those indicators makes forecasts more
+                accurate than using fashion history alone.
+              </p>
+            </article>
+          </div>
+          <section class="welcome-readings" aria-label="Reading the results">
+            <h2>What you’ll see</h2>
+            <p>
+              <strong>Search interest:</strong> an index from 0 to 100. A value
+              of 100 is the peak interest for that search within its source
+              period; it is not a percentage of people or a sales figure.
+            </p>
+            <p>
+              <strong>Clothing in photographs:</strong> the percentage of
+              labeled records from photographs showing a feature, such as a
+              color or neckline. The photo sample combines labeled records from
+              two research collections.
+            </p>
+            <p>
+              <strong>Forecast accuracy:</strong> how far past predictions were
+              from recorded values. Lower error is better. Compare the model
+              with a simple forecast, then check whether world data helped.
+            </p>
+          </section>
+          <div class="welcome-next">
+            <a href="#outlook" class="welcome-cta"
+              >Explore forecasts <span aria-hidden="true">→</span></a
+            >
+            <p>
+              Begin with All styles to compare relationships, then inspect one
+              style. The chat assistant uses your selected style and forecast
+              date to explain the evidence.
+            </p>
+          </div>
+          <div class="welcome-next">
+            <button id="start-demo" type="button">
+              Try a focused example: skinny jeans
+            </button>
+            <p>
+              Follow one style from its recorded history to its forecast. Use
+              Forecasts to check accuracy and economic relationships, then open
+              the chat assistant to explain the results.
+            </p>
+          </div>
+          <div class="welcome-next">
+            <button id="color-demo" type="button">
+              Explore color forecasts
+            </button>
+            <p>
+              Choose a color to explore its history and predicted change in the
+              clothing-photo data.
+            </p>
+          </div>
+        </section>
+        <section id="analysis" class="broad-page" hidden>
+          <div class="global-selection">
+            <div
+              class="selection-panel"
+              id="selection-panel"
+              role="region"
+              aria-label="Shared style selection"
+            >
+              <h2>
+                Choose your analysis
+                <span class="shared-selection-tag">Forecast settings</span>
+              </h2>
+              <p class="selection-help" id="selection-help">
+                Choose all styles for an overview, or choose one style. These
+                settings control the results below and the chat assistant.
+              </p>
+              <div class="broad-controls">
+                <label>Category<select id="attribute"></select></label
+                ><label>Style<select id="value"></select></label
+                ><label id="forecast-from-control"
+                  >Forecast from<select id="forecast-from"></select></label
+                ><label id="horizon-control"
+                  >Look ahead<select id="horizon">
+                    <option value="1">1 month</option>
+                    <option value="3">3 months</option>
+                  </select></label
+                ><label id="approach-control"
+                  >Forecast uses<select id="approach">
+                    <option value="context">Styles + world context</option>
+                    <option value="history">Style history only</option>
+                  </select></label
+                >
+              </div>
+              <p id="forecast-mode-status" class="table-note" role="status"></p>
+              <p
+                id="selection-summary"
+                class="selection-summary"
+                aria-live="polite"
+              ></p>
+              <p class="scope-line" id="data-coverage">
+                Loading saved study details…
+              </p>
+            </div>
+          </div>
+          <section
+            id="all-styles-overview"
+            hidden
+            aria-label="All styles overview"
+          >
+            <h2>Explore all styles</h2>
+            <p class="broad-intro" id="overview-help">
+              Browse every available signal. Open a source group, then choose a
+              style for a closer look.
+            </p>
+            <p class="table-note">
+              Search indexes and outfit percentages are different measurements.
+              They are shown separately, with no combined popularity score or
+              forecast.
+            </p>
+            <div id="baseline-overview" class="table-scroll" hidden></div>
+            <div id="overview-groups"></div>
+          </section>
+          <section id="outlook" class="analysis-section">
+            <div class="stats">
+              <article class="stat">
+                <p class="stat-label" id="last-share-label">
+                  LAST MEASURED SHARE
+                </p>
+                <p id="last-share" class="stat-number">—</p>
+                <p class="stat-detail" id="measurement-note">
+                  A source-specific fashion measurement.
+                </p>
+              </article>
+              <article class="stat">
+                <p id="forecast-label" class="stat-label">
+                  AFTER-DATASET FORECAST · UNSCORED
+                </p>
+                <p id="new-forecast" class="stat-number">—</p>
+                <p class="stat-detail">Prediction for the selected month.</p>
+              </article>
+              <article class="stat">
+                <p class="stat-label">TYPICAL PAST ERROR</p>
+                <p id="new-error" class="stat-number">—</p>
+                <p class="stat-detail">
+                  <span id="test-period"
+                    >Mean absolute error in percentage points.</span
+                  >
+                </p>
+              </article>
+            </div>
+            <div id="forecast-reveal" hidden>
+              <button id="reveal-outcome" type="button" aria-pressed="false">
+                Reveal actual result
+              </button>
+              <p id="forecast-outcome" role="status"></p>
+            </div>
+            <p id="forecast-takeaway" class="result-summary" role="status"></p>
+            <details>
+              <summary>Data limits</summary>
+              <p id="quality-note" class="table-note"></p>
+            </details>
+            <div class="broad-chart-heading">
+              <h2 id="style-title">Style history and forecasts</h2>
+              <label
+                >Chart view<select id="chart-mode">
+                  <option value="test">
+                    Past predictions vs. actual values
+                  </option>
+                  <option value="future" selected>
+                    Forecast after the last observation
+                  </option>
+                </select></label
+              >
+            </div>
+            <p class="broad-legend">
+              <span id="measured-legend">— Measured value</span
+              ><span>┄ Model prediction</span
+              ><span>·· Simple comparison forecast</span>
+            </p>
+            <div id="style-chart" class="broad-chart"></div>
+            <section
+              id="supporting-evidence"
+              aria-label="Photo sample comparison"
+            ></section>
+            <button id="export-style" type="button" class="button quiet">
+              Download this style’s forecasts
+            </button>
+            <details>
+              <summary>Read the chart values as a table</summary>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Month</th>
+                      <th>Measured (<span data-measure-unit>%</span>)</th>
+                      <th>
+                        Model prediction (<span data-measure-unit>%</span>)
+                      </th>
+                      <th>
+                        Simple comparison (<span data-measure-unit>%</span>)
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="style-values"></tbody>
+                </table>
+              </div>
+            </details>
+          </section>
+          <section class="analysis-section" id="methods">
+            <h2>How accurate were the predictions?</h2>
+            <p class="broad-intro">
+              <span id="evaluation-summary"
+                >Ridge and boosted trees learn changes in style shares and are
+                compared on held-out dates.</span
+              >
+            </p>
+            <p id="model-takeaway" class="result-summary"></p>
+            <p id="world-accuracy" class="result-summary"></p>
+            <p class="table-note">
+              Lower error means predictions were closer to the observed values.
+            </p>
+            <details>
+              <summary>See model results and test details</summary>
+              <p id="experiment-verdict"></p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Model</th>
+                      <th>
+                        Average absolute error (<span id="metric-unit">pp</span
+                        >)
+                      </th>
+                      <th>RMSE (<span id="rmse-unit">pp</span>)</th>
+                      <th>Correct up/down direction</th>
+                    </tr>
+                  </thead>
+                  <tbody id="new-models"></tbody>
+                </table>
+              </div>
+              <p class="table-note">
+                Errors are balanced within each source cohort.
+                <span id="sample-summary"></span> Context data use current
+                revisions, so this is a retrospective comparison, not a verified
+                real-time simulation.
+              </p>
+              <p class="table-note">
+                Available signals: mini/midi/maxi skirts, fashion direction
+                searches, skinny jeans, clothing patterns and colors, garment
+                category, sleeves, neckline, collars, neckties, scarves,
+                jackets, hats, glasses, and layering. Hair volume and broad
+                labels such as “minimalist” or “extravagant” are not present and
+                are not fabricated. No manual photo labeling is required.
+              </p>
+              <a
+                id="model-source"
+                class="text-link"
+                href="https://geostyle.cs.cornell.edu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Selected measurement’s source and research</a
+              >
+            </details>
+          </section>
+          <section
+            id="model-controls"
+            hidden
+            aria-label="World context options"
+          >
+            <h2>World context</h2>
+            <p class="table-note">
+              Forecast accuracy asks whether earlier data helped predict later
+              fashion measurements. Correlation asks whether measurements moved
+              together in the same months. These are different checks.
+            </p>
+            <details>
+              <summary>
+                What is world context, and where does it come from?
+              </summary>
+              <p>
+                World context means economic and geopolitical indicators:
+                unemployment and inflation from BLS/FRED and OECD; economic and
+                trade-policy uncertainty from Baker, Bloom, Davis, and the
+                Economic Policy Uncertainty project; and geopolitical risk from
+                Caldara and Iacoviello. Available indicators depend on the
+                selected source.
+                <a
+                  href="https://fred.stlouisfed.org/"
+                  target="_blank"
+                  rel="noopener"
+                  >FRED</a
+                >
+                ·
+                <a
+                  href="https://www.policyuncertainty.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >Policy uncertainty</a
+                >
+                ·
+                <a
+                  href="https://www.matteoiacoviello.com/gpr.htm"
+                  target="_blank"
+                  rel="noopener"
+                  >Geopolitical risk</a
+                >
+              </p>
+              <p>
+                Forecasts use earlier indicator values and changes with a
+                two-month lag. Relationship charts compare the same month. These
+                are revised historical data, so a relationship does not
+                establish cause.
+              </p>
+            </details>
+          </section>
+          <section
+            id="relationship-explorer"
+            hidden
+            aria-labelledby="relationship-heading"
+          >
+            <h2 id="relationship-heading">
+              Which relationships are worth investigating?
+            </h2>
+            <p id="relationship-scope" class="table-note"></p>
+            <p
+              id="relationship-verdict"
+              class="result-summary"
+              role="status"
+            ></p>
+            <p>
+              Ranked by the size of the correlation in monthly changes after
+              removing recurring seasonal patterns. Select Inspect to compare
+              the raw history and read the checks.
+            </p>
+            <div class="table-scroll">
+              <table>
+                <caption>
+                  Largest measured associations · exploratory
+                </caption>
+                <thead>
+                  <tr>
+                    <th>Style and source</th>
+                    <th>World indicator</th>
+                    <th>Adjusted r</th>
+                    <th>Two halves</th>
+                    <th>Explore</th>
+                  </tr>
+                </thead>
+                <tbody id="relationship-ranking"></tbody>
+              </table>
+            </div>
+            <details>
+              <summary>What do these checks mean?</summary>
+              <p>
+                Correlation r ranges from −1 (opposite movement) to +1 (same
+                movement). A large value can come from a shared trend or
+                seasonality. The adjusted check compares monthly changes after
+                subtracting their calendar-month averages. “Two halves” checks
+                whether the direction agrees in the earlier and later history.
+                An adjusted q ≤ 0.05 plus matching directions passes this
+                exploratory screen; it is not a probability that the
+                relationship is real.
+              </p>
+              <p id="relationship-method" class="table-note"></p>
+              <a href="data/relationship-evidence.json" download
+                >Download every pair and its checks</a
+              >
+            </details>
+          </section>
+          <section class="analysis-section" id="world">
+            <div class="broad-chart-heading">
+              <h2 id="world-title">Style and world context</h2>
+              <label
+                >Compare with · this chart only<select id="world-signal">
+                  <option value="geopolitical_risk">
+                    Global geopolitical risk
+                  </option>
+                  <option value="global_policy_uncertainty">
+                    Global economic policy uncertainty
+                  </option>
+                  <option value="spain_unemployment">Spain unemployment</option>
+                </select></label
+              >
+            </div>
+            <p class="chart-guide">
+              The chart shows raw history; the checks below also examine
+              adjusted monthly changes. Compare when the lines rise and fall.
+              Each line uses its own 0–100 scale; their heights do not compare
+              real-world amounts.
+            </p>
+            <p class="broad-legend">
+              <span id="world-style-legend">— Selected style</span
+              ><span id="world-context-legend">┄ World indicator</span>
+            </p>
+            <div id="world-chart" class="broad-chart"></div>
+            <p id="relationship" class="result-summary"></p>
+            <details>
+              <summary>How to read this comparison</summary>
+              <p class="table-note">
+                Each line is scaled separately: 0 is its lowest observed value
+                and 100 is its highest. A constant series is drawn at 50. Gaps
+                represent missing observations. Correlation uses only months
+                available for both series and ranges from −1 (opposite movement)
+                to +1 (similar movement); near 0 means little linear
+                relationship. This chart compares observations in the same
+                month. Forecasting models use world indicators lagged by two
+                months.
+              </p>
+            </details>
+          </section>
+        </section>
+        <section id="about" class="broad-page">
+          <h2>What the numbers mean</h2>
+          <p class="broad-intro">
+            Search series measure relative Google search interest, not sales or
+            the share of people wearing a style. Outfit series measure the
+            percentage of sampled records assigned a clothing attribute,
+            excluding missing labels. Their units and populations remain
+            distinct throughout this tool.
+          </p>
+          <h2>How evidence is combined</h2>
+          <p id="integration-details" class="broad-intro"></p>
+          <h2>Coverage</h2>
+          <p class="broad-intro" id="coverage-details"></p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Evidence</th>
+                  <th>Signals</th>
+                  <th>Months</th>
+                  <th>Dates</th>
+                  <th>Measurement</th>
+                </tr>
+              </thead>
+              <tbody id="coverage-table"></tbody>
+            </table>
+          </div>
+          <h2>Forecasts and world context</h2>
+          <p class="broad-intro" id="context-details"></p>
+          <h2>What this tool cannot tell you</h2>
+          <p class="broad-intro">
+            It cannot give live fashion updates, explain what a specific
+            election or geopolitical conflict caused, forecast unsupported items
+            such as sandals or hair volume, or recommend what you personally
+            should wear. Source annotations may contain errors, and this photo
+            collection does not represent everyone.
+          </p>
+          <a
+            id="active-source"
+            class="text-link"
+            href="http://streetstyle.cs.cornell.edu/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Read the original StreetStyle research description</a
+          >
+        </section>
+      </main>
+    </div>
+    <button
+      id="chat-launcher"
+      class="chat-launcher"
+      type="button"
+      aria-label="Open chat assistant"
+      aria-controls="chat-panel"
+      aria-expanded="false"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        width="24"
+        height="24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        aria-hidden="true"
+      >
+        <path d="M4 4h16v12H9l-5 4V4Z" />
+        <path d="M8 8h8M8 12h5" /></svg
+      ><span>Ask a question</span>
+    </button>
+    <aside
+      id="chat-panel"
+      class="chat-panel"
+      aria-labelledby="broad-chat-title"
+      hidden
+    >
+      <button
+        id="chat-resize"
+        type="button"
+        class="chat-resize"
+        aria-label="Resize chat"
+        title="Drag this corner to resize, or use arrow keys"
+      >
+        ◩
+      </button>
+      <div class="chat-panel-heading">
+        <h2 id="broad-chat-title">Chat</h2>
+        <div class="chat-window-actions">
+          <button
+            id="chat-expand"
+            type="button"
+            aria-label="Expand chat"
+            aria-pressed="false"
+            title="Expand or restore chat"
+          >
+            ⤢</button
+          ><button id="chat-close" type="button" aria-label="Close chat">
+            ×
+          </button>
+        </div>
+      </div>
+      <section
+        class="chat-content"
+        id="chat"
+        aria-labelledby="broad-chat-title"
+      >
+        <p class="table-note">
+          Ask about your selected style, its forecast, or the evidence.
+        </p>
+        <p id="chat-selection" class="table-note"></p>
+        <p id="broad-chat-status" role="status">Checking local assistant…</p>
+        <div class="chat-examples">
+          <button
+            type="button"
+            data-question="What changed in this style, and what is its outlook?"
+          >
+            Explain this style’s outlook</button
+          ><button
+            type="button"
+            data-question="What can the economic and geopolitical signals tell us about this style?"
+          >
+            Discuss world context</button
+          ><button
+            type="button"
+            data-question="How much should I trust this forecast?"
+          >
+            How reliable is it?
+          </button>
+        </div>
+        <div
+          id="broad-conversation"
+          aria-live="polite"
+          aria-relevant="additions"
+        ></div>
+        <form id="broad-chat-form">
+          <label for="broad-question"
+            >Your question
+            <span class="chat-input-hint"
+              >Enter to send · Shift+Enter for a new line</span
+            ></label
+          ><textarea
+            id="broad-question"
+            rows="3"
+            maxlength="2000"
+            placeholder="For example: What does the forecast mean for this style?"
+            required
+          ></textarea>
+          <div class="chat-actions">
+            <button type="button" id="broad-clear">Clear conversation</button
+            ><button type="submit" id="broad-send">Ask</button>
+          </div>
+        </form>
+      </section>
+    </aside>
+  </body>
+</html>

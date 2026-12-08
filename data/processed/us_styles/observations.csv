@@ -1,0 +1,1381 @@
+month,style_id,attribute,category,positive_instances,person_instances,share_pct
+2013-07-01,clothing_pattern:0,clothing_pattern,Solid,34,48,70.83333333333333
+2013-07-01,clothing_pattern:1,clothing_pattern,Striped,1,48,2.0833333333333335
+2013-07-01,clothing_pattern:2,clothing_pattern,Graphics,11,48,22.916666666666668
+2013-07-01,clothing_pattern:3,clothing_pattern,Floral,2,48,4.166666666666667
+2013-07-01,clothing_pattern:4,clothing_pattern,Plaid,0,48,0.0
+2013-07-01,clothing_pattern:5,clothing_pattern,Spotted,0,48,0.0
+2013-07-01,major_color:0,major_color,Black,14,45,31.11111111111111
+2013-07-01,major_color:1,major_color,Red,3,45,6.666666666666667
+2013-07-01,major_color:2,major_color,White,12,45,26.666666666666668
+2013-07-01,major_color:3,major_color,Blue,5,45,11.11111111111111
+2013-07-01,major_color:4,major_color,Gray,1,45,2.2222222222222223
+2013-07-01,major_color:5,major_color,Yellow,2,45,4.444444444444445
+2013-07-01,major_color:6,major_color,More than 1 color,2,45,4.444444444444445
+2013-07-01,major_color:7,major_color,Brown,0,45,0.0
+2013-07-01,major_color:8,major_color,Green,3,45,6.666666666666667
+2013-07-01,major_color:9,major_color,Pink,3,45,6.666666666666667
+2013-07-01,major_color:10,major_color,Orange,0,45,0.0
+2013-07-01,major_color:11,major_color,Purple,0,45,0.0
+2013-07-01,major_color:12,major_color,Cyan,0,45,0.0
+2013-07-01,wearing_necktie:0,wearing_necktie,No,58,59,98.30508474576271
+2013-07-01,wearing_necktie:1,wearing_necktie,Yes,1,59,1.694915254237288
+2013-07-01,collar_presence:0,collar_presence,No,45,59,76.27118644067797
+2013-07-01,collar_presence:1,collar_presence,Yes,14,59,23.728813559322035
+2013-07-01,wearing_scarf:0,wearing_scarf,No,57,59,96.61016949152543
+2013-07-01,wearing_scarf:1,wearing_scarf,Yes,2,59,3.389830508474576
+2013-07-01,sleeve_length:0,sleeve_length,Short sleeve,25,53,47.16981132075472
+2013-07-01,sleeve_length:1,sleeve_length,Long sleeve,12,53,22.641509433962263
+2013-07-01,sleeve_length:2,sleeve_length,No sleeve,16,53,30.18867924528302
+2013-07-01,neckline_shape:0,neckline_shape,Round,29,47,61.702127659574465
+2013-07-01,neckline_shape:1,neckline_shape,Folded,11,47,23.404255319148938
+2013-07-01,neckline_shape:2,neckline_shape,V-shape,7,47,14.893617021276595
+2013-07-01,clothing_category:0,clothing_category,Dress,6,48,12.5
+2013-07-01,clothing_category:1,clothing_category,Outerwear,2,48,4.166666666666667
+2013-07-01,clothing_category:2,clothing_category,T-shirt,21,48,43.75
+2013-07-01,clothing_category:3,clothing_category,Suit,0,48,0.0
+2013-07-01,clothing_category:4,clothing_category,Shirt,10,48,20.833333333333332
+2013-07-01,clothing_category:5,clothing_category,Sweater,1,48,2.0833333333333335
+2013-07-01,clothing_category:6,clothing_category,Tank top,8,48,16.666666666666668
+2013-07-01,wearing_jacket:0,wearing_jacket,No,53,56,94.64285714285714
+2013-07-01,wearing_jacket:1,wearing_jacket,Yes,3,56,5.357142857142857
+2013-07-01,wearing_hat:0,wearing_hat,No,52,57,91.2280701754386
+2013-07-01,wearing_hat:1,wearing_hat,Yes,5,57,8.771929824561404
+2013-07-01,wearing_glasses:0,wearing_glasses,No,45,58,77.58620689655173
+2013-07-01,wearing_glasses:1,wearing_glasses,Yes,13,58,22.413793103448278
+2013-07-01,multiple_layers:0,multiple_layers,One layer,45,54,83.33333333333333
+2013-07-01,multiple_layers:1,multiple_layers,Multiple layers,9,54,16.666666666666668
+2013-08-01,clothing_pattern:0,clothing_pattern,Solid,32,48,66.66666666666667
+2013-08-01,clothing_pattern:1,clothing_pattern,Striped,2,48,4.166666666666667
+2013-08-01,clothing_pattern:2,clothing_pattern,Graphics,12,48,25.0
+2013-08-01,clothing_pattern:3,clothing_pattern,Floral,1,48,2.0833333333333335
+2013-08-01,clothing_pattern:4,clothing_pattern,Plaid,1,48,2.0833333333333335
+2013-08-01,clothing_pattern:5,clothing_pattern,Spotted,0,48,0.0
+2013-08-01,major_color:0,major_color,Black,21,49,42.857142857142854
+2013-08-01,major_color:1,major_color,Red,5,49,10.204081632653061
+2013-08-01,major_color:2,major_color,White,5,49,10.204081632653061
+2013-08-01,major_color:3,major_color,Blue,5,49,10.204081632653061
+2013-08-01,major_color:4,major_color,Gray,1,49,2.0408163265306123
+2013-08-01,major_color:5,major_color,Yellow,1,49,2.0408163265306123
+2013-08-01,major_color:6,major_color,More than 1 color,5,49,10.204081632653061
+2013-08-01,major_color:7,major_color,Brown,1,49,2.0408163265306123
+2013-08-01,major_color:8,major_color,Green,2,49,4.081632653061225
+2013-08-01,major_color:9,major_color,Pink,3,49,6.122448979591836
+2013-08-01,major_color:10,major_color,Orange,0,49,0.0
+2013-08-01,major_color:11,major_color,Purple,0,49,0.0
+2013-08-01,major_color:12,major_color,Cyan,0,49,0.0
+2013-08-01,wearing_necktie:0,wearing_necktie,No,56,57,98.24561403508773
+2013-08-01,wearing_necktie:1,wearing_necktie,Yes,1,57,1.7543859649122806
+2013-08-01,collar_presence:0,collar_presence,No,45,53,84.90566037735849
+2013-08-01,collar_presence:1,collar_presence,Yes,8,53,15.09433962264151
+2013-08-01,wearing_scarf:0,wearing_scarf,No,54,56,96.42857142857143
+2013-08-01,wearing_scarf:1,wearing_scarf,Yes,2,56,3.5714285714285716
+2013-08-01,sleeve_length:0,sleeve_length,Short sleeve,19,52,36.53846153846154
+2013-08-01,sleeve_length:1,sleeve_length,Long sleeve,17,52,32.69230769230769
+2013-08-01,sleeve_length:2,sleeve_length,No sleeve,16,52,30.76923076923077
+2013-08-01,neckline_shape:0,neckline_shape,Round,27,41,65.85365853658537
+2013-08-01,neckline_shape:1,neckline_shape,Folded,8,41,19.51219512195122
+2013-08-01,neckline_shape:2,neckline_shape,V-shape,6,41,14.634146341463415
+2013-08-01,clothing_category:0,clothing_category,Dress,7,43,16.27906976744186
+2013-08-01,clothing_category:1,clothing_category,Outerwear,1,43,2.3255813953488373
+2013-08-01,clothing_category:2,clothing_category,T-shirt,15,43,34.883720930232556
+2013-08-01,clothing_category:3,clothing_category,Suit,1,43,2.3255813953488373
+2013-08-01,clothing_category:4,clothing_category,Shirt,9,43,20.930232558139537
+2013-08-01,clothing_category:5,clothing_category,Sweater,1,43,2.3255813953488373
+2013-08-01,clothing_category:6,clothing_category,Tank top,9,43,20.930232558139537
+2013-08-01,wearing_jacket:0,wearing_jacket,No,49,55,89.0909090909091
+2013-08-01,wearing_jacket:1,wearing_jacket,Yes,6,55,10.909090909090908
+2013-08-01,wearing_hat:0,wearing_hat,No,52,55,94.54545454545455
+2013-08-01,wearing_hat:1,wearing_hat,Yes,3,55,5.454545454545454
+2013-08-01,wearing_glasses:0,wearing_glasses,No,49,55,89.0909090909091
+2013-08-01,wearing_glasses:1,wearing_glasses,Yes,6,55,10.909090909090908
+2013-08-01,multiple_layers:0,multiple_layers,One layer,42,53,79.24528301886792
+2013-08-01,multiple_layers:1,multiple_layers,Multiple layers,11,53,20.754716981132077
+2013-09-01,clothing_pattern:0,clothing_pattern,Solid,36,49,73.46938775510205
+2013-09-01,clothing_pattern:1,clothing_pattern,Striped,0,49,0.0
+2013-09-01,clothing_pattern:2,clothing_pattern,Graphics,11,49,22.448979591836736
+2013-09-01,clothing_pattern:3,clothing_pattern,Floral,2,49,4.081632653061225
+2013-09-01,clothing_pattern:4,clothing_pattern,Plaid,0,49,0.0
+2013-09-01,clothing_pattern:5,clothing_pattern,Spotted,0,49,0.0
+2013-09-01,major_color:0,major_color,Black,15,48,31.25
+2013-09-01,major_color:1,major_color,Red,3,48,6.25
+2013-09-01,major_color:2,major_color,White,10,48,20.833333333333332
+2013-09-01,major_color:3,major_color,Blue,9,48,18.75
+2013-09-01,major_color:4,major_color,Gray,3,48,6.25
+2013-09-01,major_color:5,major_color,Yellow,1,48,2.0833333333333335
+2013-09-01,major_color:6,major_color,More than 1 color,3,48,6.25
+2013-09-01,major_color:7,major_color,Brown,1,48,2.0833333333333335
+2013-09-01,major_color:8,major_color,Green,1,48,2.0833333333333335
+2013-09-01,major_color:9,major_color,Pink,1,48,2.0833333333333335
+2013-09-01,major_color:10,major_color,Orange,0,48,0.0
+2013-09-01,major_color:11,major_color,Purple,1,48,2.0833333333333335
+2013-09-01,major_color:12,major_color,Cyan,0,48,0.0
+2013-09-01,wearing_necktie:0,wearing_necktie,No,55,58,94.82758620689656
+2013-09-01,wearing_necktie:1,wearing_necktie,Yes,3,58,5.172413793103448
+2013-09-01,collar_presence:0,collar_presence,No,49,57,85.96491228070175
+2013-09-01,collar_presence:1,collar_presence,Yes,8,57,14.035087719298245
+2013-09-01,wearing_scarf:0,wearing_scarf,No,55,58,94.82758620689656
+2013-09-01,wearing_scarf:1,wearing_scarf,Yes,3,58,5.172413793103448
+2013-09-01,sleeve_length:0,sleeve_length,Short sleeve,19,57,33.333333333333336
+2013-09-01,sleeve_length:1,sleeve_length,Long sleeve,23,57,40.35087719298246
+2013-09-01,sleeve_length:2,sleeve_length,No sleeve,15,57,26.31578947368421
+2013-09-01,neckline_shape:0,neckline_shape,Round,29,47,61.702127659574465
+2013-09-01,neckline_shape:1,neckline_shape,Folded,11,47,23.404255319148938
+2013-09-01,neckline_shape:2,neckline_shape,V-shape,7,47,14.893617021276595
+2013-09-01,clothing_category:0,clothing_category,Dress,7,46,15.217391304347826
+2013-09-01,clothing_category:1,clothing_category,Outerwear,5,46,10.869565217391305
+2013-09-01,clothing_category:2,clothing_category,T-shirt,16,46,34.78260869565217
+2013-09-01,clothing_category:3,clothing_category,Suit,3,46,6.521739130434782
+2013-09-01,clothing_category:4,clothing_category,Shirt,5,46,10.869565217391305
+2013-09-01,clothing_category:5,clothing_category,Sweater,4,46,8.695652173913043
+2013-09-01,clothing_category:6,clothing_category,Tank top,6,46,13.043478260869565
+2013-09-01,wearing_jacket:0,wearing_jacket,No,46,56,82.14285714285714
+2013-09-01,wearing_jacket:1,wearing_jacket,Yes,10,56,17.857142857142858
+2013-09-01,wearing_hat:0,wearing_hat,No,53,58,91.37931034482759
+2013-09-01,wearing_hat:1,wearing_hat,Yes,5,58,8.620689655172415
+2013-09-01,wearing_glasses:0,wearing_glasses,No,48,57,84.21052631578948
+2013-09-01,wearing_glasses:1,wearing_glasses,Yes,9,57,15.789473684210526
+2013-09-01,multiple_layers:0,multiple_layers,One layer,37,57,64.91228070175438
+2013-09-01,multiple_layers:1,multiple_layers,Multiple layers,20,57,35.08771929824562
+2013-10-01,clothing_pattern:0,clothing_pattern,Solid,37,50,74.0
+2013-10-01,clothing_pattern:1,clothing_pattern,Striped,3,50,6.0
+2013-10-01,clothing_pattern:2,clothing_pattern,Graphics,8,50,16.0
+2013-10-01,clothing_pattern:3,clothing_pattern,Floral,0,50,0.0
+2013-10-01,clothing_pattern:4,clothing_pattern,Plaid,1,50,2.0
+2013-10-01,clothing_pattern:5,clothing_pattern,Spotted,1,50,2.0
+2013-10-01,major_color:0,major_color,Black,14,48,29.166666666666668
+2013-10-01,major_color:1,major_color,Red,2,48,4.166666666666667
+2013-10-01,major_color:2,major_color,White,11,48,22.916666666666668
+2013-10-01,major_color:3,major_color,Blue,10,48,20.833333333333332
+2013-10-01,major_color:4,major_color,Gray,5,48,10.416666666666666
+2013-10-01,major_color:5,major_color,Yellow,0,48,0.0
+2013-10-01,major_color:6,major_color,More than 1 color,3,48,6.25
+2013-10-01,major_color:7,major_color,Brown,0,48,0.0
+2013-10-01,major_color:8,major_color,Green,1,48,2.0833333333333335
+2013-10-01,major_color:9,major_color,Pink,2,48,4.166666666666667
+2013-10-01,major_color:10,major_color,Orange,0,48,0.0
+2013-10-01,major_color:11,major_color,Purple,0,48,0.0
+2013-10-01,major_color:12,major_color,Cyan,0,48,0.0
+2013-10-01,wearing_necktie:0,wearing_necktie,No,58,59,98.30508474576271
+2013-10-01,wearing_necktie:1,wearing_necktie,Yes,1,59,1.694915254237288
+2013-10-01,collar_presence:0,collar_presence,No,41,57,71.9298245614035
+2013-10-01,collar_presence:1,collar_presence,Yes,16,57,28.07017543859649
+2013-10-01,wearing_scarf:0,wearing_scarf,No,59,59,100.0
+2013-10-01,wearing_scarf:1,wearing_scarf,Yes,0,59,0.0
+2013-10-01,sleeve_length:0,sleeve_length,Short sleeve,13,52,25.0
+2013-10-01,sleeve_length:1,sleeve_length,Long sleeve,30,52,57.69230769230769
+2013-10-01,sleeve_length:2,sleeve_length,No sleeve,9,52,17.307692307692307
+2013-10-01,neckline_shape:0,neckline_shape,Round,23,49,46.93877551020408
+2013-10-01,neckline_shape:1,neckline_shape,Folded,19,49,38.775510204081634
+2013-10-01,neckline_shape:2,neckline_shape,V-shape,7,49,14.285714285714286
+2013-10-01,clothing_category:0,clothing_category,Dress,4,47,8.51063829787234
+2013-10-01,clothing_category:1,clothing_category,Outerwear,8,47,17.02127659574468
+2013-10-01,clothing_category:2,clothing_category,T-shirt,14,47,29.78723404255319
+2013-10-01,clothing_category:3,clothing_category,Suit,3,47,6.382978723404255
+2013-10-01,clothing_category:4,clothing_category,Shirt,11,47,23.404255319148938
+2013-10-01,clothing_category:5,clothing_category,Sweater,2,47,4.25531914893617
+2013-10-01,clothing_category:6,clothing_category,Tank top,5,47,10.638297872340425
+2013-10-01,wearing_jacket:0,wearing_jacket,No,42,58,72.41379310344827
+2013-10-01,wearing_jacket:1,wearing_jacket,Yes,16,58,27.586206896551722
+2013-10-01,wearing_hat:0,wearing_hat,No,52,58,89.65517241379311
+2013-10-01,wearing_hat:1,wearing_hat,Yes,6,58,10.344827586206897
+2013-10-01,wearing_glasses:0,wearing_glasses,No,52,57,91.2280701754386
+2013-10-01,wearing_glasses:1,wearing_glasses,Yes,5,57,8.771929824561404
+2013-10-01,multiple_layers:0,multiple_layers,One layer,37,55,67.27272727272727
+2013-10-01,multiple_layers:1,multiple_layers,Multiple layers,18,55,32.72727272727273
+2013-11-01,clothing_pattern:0,clothing_pattern,Solid,39,57,68.42105263157895
+2013-11-01,clothing_pattern:1,clothing_pattern,Striped,3,57,5.2631578947368425
+2013-11-01,clothing_pattern:2,clothing_pattern,Graphics,12,57,21.05263157894737
+2013-11-01,clothing_pattern:3,clothing_pattern,Floral,2,57,3.508771929824561
+2013-11-01,clothing_pattern:4,clothing_pattern,Plaid,1,57,1.7543859649122806
+2013-11-01,clothing_pattern:5,clothing_pattern,Spotted,0,57,0.0
+2013-11-01,major_color:0,major_color,Black,14,50,28.0
+2013-11-01,major_color:1,major_color,Red,1,50,2.0
+2013-11-01,major_color:2,major_color,White,10,50,20.0
+2013-11-01,major_color:3,major_color,Blue,8,50,16.0
+2013-11-01,major_color:4,major_color,Gray,3,50,6.0
+2013-11-01,major_color:5,major_color,Yellow,0,50,0.0
+2013-11-01,major_color:6,major_color,More than 1 color,7,50,14.0
+2013-11-01,major_color:7,major_color,Brown,2,50,4.0
+2013-11-01,major_color:8,major_color,Green,2,50,4.0
+2013-11-01,major_color:9,major_color,Pink,2,50,4.0
+2013-11-01,major_color:10,major_color,Orange,0,50,0.0
+2013-11-01,major_color:11,major_color,Purple,1,50,2.0
+2013-11-01,major_color:12,major_color,Cyan,0,50,0.0
+2013-11-01,wearing_necktie:0,wearing_necktie,No,58,64,90.625
+2013-11-01,wearing_necktie:1,wearing_necktie,Yes,6,64,9.375
+2013-11-01,collar_presence:0,collar_presence,No,39,60,65.0
+2013-11-01,collar_presence:1,collar_presence,Yes,21,60,35.0
+2013-11-01,wearing_scarf:0,wearing_scarf,No,61,64,95.3125
+2013-11-01,wearing_scarf:1,wearing_scarf,Yes,3,64,4.6875
+2013-11-01,sleeve_length:0,sleeve_length,Short sleeve,10,63,15.873015873015873
+2013-11-01,sleeve_length:1,sleeve_length,Long sleeve,47,63,74.60317460317461
+2013-11-01,sleeve_length:2,sleeve_length,No sleeve,6,63,9.523809523809524
+2013-11-01,neckline_shape:0,neckline_shape,Round,24,54,44.44444444444444
+2013-11-01,neckline_shape:1,neckline_shape,Folded,26,54,48.148148148148145
+2013-11-01,neckline_shape:2,neckline_shape,V-shape,4,54,7.407407407407407
+2013-11-01,clothing_category:0,clothing_category,Dress,2,50,4.0
+2013-11-01,clothing_category:1,clothing_category,Outerwear,17,50,34.0
+2013-11-01,clothing_category:2,clothing_category,T-shirt,5,50,10.0
+2013-11-01,clothing_category:3,clothing_category,Suit,8,50,16.0
+2013-11-01,clothing_category:4,clothing_category,Shirt,9,50,18.0
+2013-11-01,clothing_category:5,clothing_category,Sweater,3,50,6.0
+2013-11-01,clothing_category:6,clothing_category,Tank top,6,50,12.0
+2013-11-01,wearing_jacket:0,wearing_jacket,No,36,64,56.25
+2013-11-01,wearing_jacket:1,wearing_jacket,Yes,28,64,43.75
+2013-11-01,wearing_hat:0,wearing_hat,No,58,63,92.06349206349206
+2013-11-01,wearing_hat:1,wearing_hat,Yes,5,63,7.936507936507937
+2013-11-01,wearing_glasses:0,wearing_glasses,No,55,64,85.9375
+2013-11-01,wearing_glasses:1,wearing_glasses,Yes,9,64,14.0625
+2013-11-01,multiple_layers:0,multiple_layers,One layer,29,64,45.3125
+2013-11-01,multiple_layers:1,multiple_layers,Multiple layers,35,64,54.6875
+2013-12-01,clothing_pattern:0,clothing_pattern,Solid,43,60,71.66666666666667
+2013-12-01,clothing_pattern:1,clothing_pattern,Striped,1,60,1.6666666666666667
+2013-12-01,clothing_pattern:2,clothing_pattern,Graphics,9,60,15.0
+2013-12-01,clothing_pattern:3,clothing_pattern,Floral,2,60,3.3333333333333335
+2013-12-01,clothing_pattern:4,clothing_pattern,Plaid,4,60,6.666666666666667
+2013-12-01,clothing_pattern:5,clothing_pattern,Spotted,1,60,1.6666666666666667
+2013-12-01,major_color:0,major_color,Black,22,49,44.89795918367347
+2013-12-01,major_color:1,major_color,Red,3,49,6.122448979591836
+2013-12-01,major_color:2,major_color,White,7,49,14.285714285714286
+2013-12-01,major_color:3,major_color,Blue,4,49,8.16326530612245
+2013-12-01,major_color:4,major_color,Gray,2,49,4.081632653061225
+2013-12-01,major_color:5,major_color,Yellow,0,49,0.0
+2013-12-01,major_color:6,major_color,More than 1 color,6,49,12.244897959183673
+2013-12-01,major_color:7,major_color,Brown,1,49,2.0408163265306123
+2013-12-01,major_color:8,major_color,Green,2,49,4.081632653061225
+2013-12-01,major_color:9,major_color,Pink,1,49,2.0408163265306123
+2013-12-01,major_color:10,major_color,Orange,0,49,0.0
+2013-12-01,major_color:11,major_color,Purple,1,49,2.0408163265306123
+2013-12-01,major_color:12,major_color,Cyan,0,49,0.0
+2013-12-01,wearing_necktie:0,wearing_necktie,No,62,66,93.93939393939394
+2013-12-01,wearing_necktie:1,wearing_necktie,Yes,4,66,6.0606060606060606
+2013-12-01,collar_presence:0,collar_presence,No,35,56,62.5
+2013-12-01,collar_presence:1,collar_presence,Yes,21,56,37.5
+2013-12-01,wearing_scarf:0,wearing_scarf,No,56,67,83.58208955223881
+2013-12-01,wearing_scarf:1,wearing_scarf,Yes,11,67,16.417910447761194
+2013-12-01,sleeve_length:0,sleeve_length,Short sleeve,7,64,10.9375
+2013-12-01,sleeve_length:1,sleeve_length,Long sleeve,51,64,79.6875
+2013-12-01,sleeve_length:2,sleeve_length,No sleeve,6,64,9.375
+2013-12-01,neckline_shape:0,neckline_shape,Round,18,49,36.734693877551024
+2013-12-01,neckline_shape:1,neckline_shape,Folded,29,49,59.183673469387756
+2013-12-01,neckline_shape:2,neckline_shape,V-shape,2,49,4.081632653061225
+2013-12-01,clothing_category:0,clothing_category,Dress,5,55,9.090909090909092
+2013-12-01,clothing_category:1,clothing_category,Outerwear,21,55,38.18181818181818
+2013-12-01,clothing_category:2,clothing_category,T-shirt,6,55,10.909090909090908
+2013-12-01,clothing_category:3,clothing_category,Suit,5,55,9.090909090909092
+2013-12-01,clothing_category:4,clothing_category,Shirt,7,55,12.727272727272727
+2013-12-01,clothing_category:5,clothing_category,Sweater,8,55,14.545454545454545
+2013-12-01,clothing_category:6,clothing_category,Tank top,3,55,5.454545454545454
+2013-12-01,wearing_jacket:0,wearing_jacket,No,36,65,55.38461538461539
+2013-12-01,wearing_jacket:1,wearing_jacket,Yes,29,65,44.61538461538461
+2013-12-01,wearing_hat:0,wearing_hat,No,55,66,83.33333333333333
+2013-12-01,wearing_hat:1,wearing_hat,Yes,11,66,16.666666666666668
+2013-12-01,wearing_glasses:0,wearing_glasses,No,61,67,91.04477611940298
+2013-12-01,wearing_glasses:1,wearing_glasses,Yes,6,67,8.955223880597014
+2013-12-01,multiple_layers:0,multiple_layers,One layer,27,65,41.53846153846154
+2013-12-01,multiple_layers:1,multiple_layers,Multiple layers,38,65,58.46153846153846
+2014-01-01,clothing_pattern:0,clothing_pattern,Solid,46,61,75.40983606557377
+2014-01-01,clothing_pattern:1,clothing_pattern,Striped,1,61,1.639344262295082
+2014-01-01,clothing_pattern:2,clothing_pattern,Graphics,10,61,16.39344262295082
+2014-01-01,clothing_pattern:3,clothing_pattern,Floral,3,61,4.918032786885246
+2014-01-01,clothing_pattern:4,clothing_pattern,Plaid,0,61,0.0
+2014-01-01,clothing_pattern:5,clothing_pattern,Spotted,1,61,1.639344262295082
+2014-01-01,major_color:0,major_color,Black,20,51,39.21568627450981
+2014-01-01,major_color:1,major_color,Red,3,51,5.882352941176471
+2014-01-01,major_color:2,major_color,White,13,51,25.49019607843137
+2014-01-01,major_color:3,major_color,Blue,4,51,7.8431372549019605
+2014-01-01,major_color:4,major_color,Gray,3,51,5.882352941176471
+2014-01-01,major_color:5,major_color,Yellow,0,51,0.0
+2014-01-01,major_color:6,major_color,More than 1 color,4,51,7.8431372549019605
+2014-01-01,major_color:7,major_color,Brown,1,51,1.9607843137254901
+2014-01-01,major_color:8,major_color,Green,1,51,1.9607843137254901
+2014-01-01,major_color:9,major_color,Pink,0,51,0.0
+2014-01-01,major_color:10,major_color,Orange,1,51,1.9607843137254901
+2014-01-01,major_color:11,major_color,Purple,1,51,1.9607843137254901
+2014-01-01,major_color:12,major_color,Cyan,0,51,0.0
+2014-01-01,wearing_necktie:0,wearing_necktie,No,68,69,98.55072463768116
+2014-01-01,wearing_necktie:1,wearing_necktie,Yes,1,69,1.4492753623188406
+2014-01-01,collar_presence:0,collar_presence,No,49,61,80.32786885245902
+2014-01-01,collar_presence:1,collar_presence,Yes,12,61,19.672131147540984
+2014-01-01,wearing_scarf:0,wearing_scarf,No,62,69,89.85507246376811
+2014-01-01,wearing_scarf:1,wearing_scarf,Yes,7,69,10.144927536231885
+2014-01-01,sleeve_length:0,sleeve_length,Short sleeve,14,68,20.58823529411765
+2014-01-01,sleeve_length:1,sleeve_length,Long sleeve,43,68,63.23529411764706
+2014-01-01,sleeve_length:2,sleeve_length,No sleeve,11,68,16.176470588235293
+2014-01-01,neckline_shape:0,neckline_shape,Round,25,43,58.13953488372093
+2014-01-01,neckline_shape:1,neckline_shape,Folded,10,43,23.25581395348837
+2014-01-01,neckline_shape:2,neckline_shape,V-shape,8,43,18.6046511627907
+2014-01-01,clothing_category:0,clothing_category,Dress,5,48,10.416666666666666
+2014-01-01,clothing_category:1,clothing_category,Outerwear,13,48,27.083333333333332
+2014-01-01,clothing_category:2,clothing_category,T-shirt,9,48,18.75
+2014-01-01,clothing_category:3,clothing_category,Suit,2,48,4.166666666666667
+2014-01-01,clothing_category:4,clothing_category,Shirt,13,48,27.083333333333332
+2014-01-01,clothing_category:5,clothing_category,Sweater,2,48,4.166666666666667
+2014-01-01,clothing_category:6,clothing_category,Tank top,4,48,8.333333333333334
+2014-01-01,wearing_jacket:0,wearing_jacket,No,42,67,62.6865671641791
+2014-01-01,wearing_jacket:1,wearing_jacket,Yes,25,67,37.3134328358209
+2014-01-01,wearing_hat:0,wearing_hat,No,59,69,85.5072463768116
+2014-01-01,wearing_hat:1,wearing_hat,Yes,10,69,14.492753623188406
+2014-01-01,wearing_glasses:0,wearing_glasses,No,66,69,95.65217391304348
+2014-01-01,wearing_glasses:1,wearing_glasses,Yes,3,69,4.3478260869565215
+2014-01-01,multiple_layers:0,multiple_layers,One layer,38,66,57.57575757575758
+2014-01-01,multiple_layers:1,multiple_layers,Multiple layers,28,66,42.42424242424242
+2014-02-01,clothing_pattern:0,clothing_pattern,Solid,36,49,73.46938775510205
+2014-02-01,clothing_pattern:1,clothing_pattern,Striped,1,49,2.0408163265306123
+2014-02-01,clothing_pattern:2,clothing_pattern,Graphics,6,49,12.244897959183673
+2014-02-01,clothing_pattern:3,clothing_pattern,Floral,1,49,2.0408163265306123
+2014-02-01,clothing_pattern:4,clothing_pattern,Plaid,3,49,6.122448979591836
+2014-02-01,clothing_pattern:5,clothing_pattern,Spotted,2,49,4.081632653061225
+2014-02-01,major_color:0,major_color,Black,17,46,36.95652173913044
+2014-02-01,major_color:1,major_color,Red,3,46,6.521739130434782
+2014-02-01,major_color:2,major_color,White,10,46,21.73913043478261
+2014-02-01,major_color:3,major_color,Blue,5,46,10.869565217391305
+2014-02-01,major_color:4,major_color,Gray,3,46,6.521739130434782
+2014-02-01,major_color:5,major_color,Yellow,0,46,0.0
+2014-02-01,major_color:6,major_color,More than 1 color,3,46,6.521739130434782
+2014-02-01,major_color:7,major_color,Brown,1,46,2.1739130434782608
+2014-02-01,major_color:8,major_color,Green,1,46,2.1739130434782608
+2014-02-01,major_color:9,major_color,Pink,2,46,4.3478260869565215
+2014-02-01,major_color:10,major_color,Orange,0,46,0.0
+2014-02-01,major_color:11,major_color,Purple,1,46,2.1739130434782608
+2014-02-01,major_color:12,major_color,Cyan,0,46,0.0
+2014-02-01,wearing_necktie:0,wearing_necktie,No,60,61,98.36065573770492
+2014-02-01,wearing_necktie:1,wearing_necktie,Yes,1,61,1.639344262295082
+2014-02-01,collar_presence:0,collar_presence,No,39,55,70.9090909090909
+2014-02-01,collar_presence:1,collar_presence,Yes,16,55,29.09090909090909
+2014-02-01,wearing_scarf:0,wearing_scarf,No,54,58,93.10344827586206
+2014-02-01,wearing_scarf:1,wearing_scarf,Yes,4,58,6.896551724137931
+2014-02-01,sleeve_length:0,sleeve_length,Short sleeve,11,55,20.0
+2014-02-01,sleeve_length:1,sleeve_length,Long sleeve,37,55,67.27272727272727
+2014-02-01,sleeve_length:2,sleeve_length,No sleeve,7,55,12.727272727272727
+2014-02-01,neckline_shape:0,neckline_shape,Round,25,47,53.191489361702125
+2014-02-01,neckline_shape:1,neckline_shape,Folded,18,47,38.297872340425535
+2014-02-01,neckline_shape:2,neckline_shape,V-shape,4,47,8.51063829787234
+2014-02-01,clothing_category:0,clothing_category,Dress,3,49,6.122448979591836
+2014-02-01,clothing_category:1,clothing_category,Outerwear,16,49,32.6530612244898
+2014-02-01,clothing_category:2,clothing_category,T-shirt,10,49,20.408163265306122
+2014-02-01,clothing_category:3,clothing_category,Suit,2,49,4.081632653061225
+2014-02-01,clothing_category:4,clothing_category,Shirt,12,49,24.489795918367346
+2014-02-01,clothing_category:5,clothing_category,Sweater,4,49,8.16326530612245
+2014-02-01,clothing_category:6,clothing_category,Tank top,2,49,4.081632653061225
+2014-02-01,wearing_jacket:0,wearing_jacket,No,37,59,62.71186440677966
+2014-02-01,wearing_jacket:1,wearing_jacket,Yes,22,59,37.28813559322034
+2014-02-01,wearing_hat:0,wearing_hat,No,51,58,87.93103448275862
+2014-02-01,wearing_hat:1,wearing_hat,Yes,7,58,12.068965517241379
+2014-02-01,wearing_glasses:0,wearing_glasses,No,53,59,89.83050847457628
+2014-02-01,wearing_glasses:1,wearing_glasses,Yes,6,59,10.169491525423728
+2014-02-01,multiple_layers:0,multiple_layers,One layer,33,58,56.89655172413793
+2014-02-01,multiple_layers:1,multiple_layers,Multiple layers,25,58,43.10344827586207
+2014-03-01,clothing_pattern:0,clothing_pattern,Solid,46,61,75.40983606557377
+2014-03-01,clothing_pattern:1,clothing_pattern,Striped,1,61,1.639344262295082
+2014-03-01,clothing_pattern:2,clothing_pattern,Graphics,10,61,16.39344262295082
+2014-03-01,clothing_pattern:3,clothing_pattern,Floral,3,61,4.918032786885246
+2014-03-01,clothing_pattern:4,clothing_pattern,Plaid,1,61,1.639344262295082
+2014-03-01,clothing_pattern:5,clothing_pattern,Spotted,0,61,0.0
+2014-03-01,major_color:0,major_color,Black,18,56,32.142857142857146
+2014-03-01,major_color:1,major_color,Red,1,56,1.7857142857142858
+2014-03-01,major_color:2,major_color,White,16,56,28.571428571428573
+2014-03-01,major_color:3,major_color,Blue,6,56,10.714285714285714
+2014-03-01,major_color:4,major_color,Gray,6,56,10.714285714285714
+2014-03-01,major_color:5,major_color,Yellow,1,56,1.7857142857142858
+2014-03-01,major_color:6,major_color,More than 1 color,3,56,5.357142857142857
+2014-03-01,major_color:7,major_color,Brown,1,56,1.7857142857142858
+2014-03-01,major_color:8,major_color,Green,1,56,1.7857142857142858
+2014-03-01,major_color:9,major_color,Pink,3,56,5.357142857142857
+2014-03-01,major_color:10,major_color,Orange,0,56,0.0
+2014-03-01,major_color:11,major_color,Purple,0,56,0.0
+2014-03-01,major_color:12,major_color,Cyan,0,56,0.0
+2014-03-01,wearing_necktie:0,wearing_necktie,No,62,64,96.875
+2014-03-01,wearing_necktie:1,wearing_necktie,Yes,2,64,3.125
+2014-03-01,collar_presence:0,collar_presence,No,46,62,74.19354838709677
+2014-03-01,collar_presence:1,collar_presence,Yes,16,62,25.806451612903224
+2014-03-01,wearing_scarf:0,wearing_scarf,No,63,64,98.4375
+2014-03-01,wearing_scarf:1,wearing_scarf,Yes,1,64,1.5625
+2014-03-01,sleeve_length:0,sleeve_length,Short sleeve,19,57,33.333333333333336
+2014-03-01,sleeve_length:1,sleeve_length,Long sleeve,30,57,52.63157894736842
+2014-03-01,sleeve_length:2,sleeve_length,No sleeve,8,57,14.035087719298245
+2014-03-01,neckline_shape:0,neckline_shape,Round,31,56,55.357142857142854
+2014-03-01,neckline_shape:1,neckline_shape,Folded,16,56,28.571428571428573
+2014-03-01,neckline_shape:2,neckline_shape,V-shape,9,56,16.071428571428573
+2014-03-01,clothing_category:0,clothing_category,Dress,8,50,16.0
+2014-03-01,clothing_category:1,clothing_category,Outerwear,4,50,8.0
+2014-03-01,clothing_category:2,clothing_category,T-shirt,16,50,32.0
+2014-03-01,clothing_category:3,clothing_category,Suit,4,50,8.0
+2014-03-01,clothing_category:4,clothing_category,Shirt,12,50,24.0
+2014-03-01,clothing_category:5,clothing_category,Sweater,1,50,2.0
+2014-03-01,clothing_category:6,clothing_category,Tank top,5,50,10.0
+2014-03-01,wearing_jacket:0,wearing_jacket,No,49,62,79.03225806451613
+2014-03-01,wearing_jacket:1,wearing_jacket,Yes,13,62,20.967741935483872
+2014-03-01,wearing_hat:0,wearing_hat,No,57,65,87.6923076923077
+2014-03-01,wearing_hat:1,wearing_hat,Yes,8,65,12.307692307692308
+2014-03-01,wearing_glasses:0,wearing_glasses,No,55,65,84.61538461538461
+2014-03-01,wearing_glasses:1,wearing_glasses,Yes,10,65,15.384615384615385
+2014-03-01,multiple_layers:0,multiple_layers,One layer,47,63,74.60317460317461
+2014-03-01,multiple_layers:1,multiple_layers,Multiple layers,16,63,25.396825396825395
+2014-04-01,clothing_pattern:0,clothing_pattern,Solid,54,86,62.7906976744186
+2014-04-01,clothing_pattern:1,clothing_pattern,Striped,5,86,5.813953488372093
+2014-04-01,clothing_pattern:2,clothing_pattern,Graphics,20,86,23.25581395348837
+2014-04-01,clothing_pattern:3,clothing_pattern,Floral,3,86,3.488372093023256
+2014-04-01,clothing_pattern:4,clothing_pattern,Plaid,3,86,3.488372093023256
+2014-04-01,clothing_pattern:5,clothing_pattern,Spotted,1,86,1.1627906976744187
+2014-04-01,major_color:0,major_color,Black,20,79,25.31645569620253
+2014-04-01,major_color:1,major_color,Red,2,79,2.5316455696202533
+2014-04-01,major_color:2,major_color,White,20,79,25.31645569620253
+2014-04-01,major_color:3,major_color,Blue,10,79,12.658227848101266
+2014-04-01,major_color:4,major_color,Gray,6,79,7.594936708860759
+2014-04-01,major_color:5,major_color,Yellow,1,79,1.2658227848101267
+2014-04-01,major_color:6,major_color,More than 1 color,12,79,15.189873417721518
+2014-04-01,major_color:7,major_color,Brown,2,79,2.5316455696202533
+2014-04-01,major_color:8,major_color,Green,2,79,2.5316455696202533
+2014-04-01,major_color:9,major_color,Pink,4,79,5.063291139240507
+2014-04-01,major_color:10,major_color,Orange,0,79,0.0
+2014-04-01,major_color:11,major_color,Purple,0,79,0.0
+2014-04-01,major_color:12,major_color,Cyan,0,79,0.0
+2014-04-01,wearing_necktie:0,wearing_necktie,No,98,101,97.02970297029702
+2014-04-01,wearing_necktie:1,wearing_necktie,Yes,3,101,2.9702970297029703
+2014-04-01,collar_presence:0,collar_presence,No,75,94,79.7872340425532
+2014-04-01,collar_presence:1,collar_presence,Yes,19,94,20.21276595744681
+2014-04-01,wearing_scarf:0,wearing_scarf,No,96,99,96.96969696969697
+2014-04-01,wearing_scarf:1,wearing_scarf,Yes,3,99,3.0303030303030303
+2014-04-01,sleeve_length:0,sleeve_length,Short sleeve,28,94,29.78723404255319
+2014-04-01,sleeve_length:1,sleeve_length,Long sleeve,45,94,47.87234042553192
+2014-04-01,sleeve_length:2,sleeve_length,No sleeve,21,94,22.340425531914892
+2014-04-01,neckline_shape:0,neckline_shape,Round,45,78,57.69230769230769
+2014-04-01,neckline_shape:1,neckline_shape,Folded,23,78,29.487179487179485
+2014-04-01,neckline_shape:2,neckline_shape,V-shape,10,78,12.820512820512821
+2014-04-01,clothing_category:0,clothing_category,Dress,10,74,13.513513513513514
+2014-04-01,clothing_category:1,clothing_category,Outerwear,16,74,21.62162162162162
+2014-04-01,clothing_category:2,clothing_category,T-shirt,19,74,25.675675675675677
+2014-04-01,clothing_category:3,clothing_category,Suit,3,74,4.054054054054054
+2014-04-01,clothing_category:4,clothing_category,Shirt,11,74,14.864864864864865
+2014-04-01,clothing_category:5,clothing_category,Sweater,5,74,6.756756756756757
+2014-04-01,clothing_category:6,clothing_category,Tank top,10,74,13.513513513513514
+2014-04-01,wearing_jacket:0,wearing_jacket,No,72,97,74.22680412371135
+2014-04-01,wearing_jacket:1,wearing_jacket,Yes,25,97,25.77319587628866
+2014-04-01,wearing_hat:0,wearing_hat,No,85,97,87.62886597938144
+2014-04-01,wearing_hat:1,wearing_hat,Yes,12,97,12.371134020618557
+2014-04-01,wearing_glasses:0,wearing_glasses,No,88,99,88.88888888888889
+2014-04-01,wearing_glasses:1,wearing_glasses,Yes,11,99,11.11111111111111
+2014-04-01,multiple_layers:0,multiple_layers,One layer,69,96,71.875
+2014-04-01,multiple_layers:1,multiple_layers,Multiple layers,27,96,28.125
+2014-05-01,clothing_pattern:0,clothing_pattern,Solid,42,71,59.15492957746479
+2014-05-01,clothing_pattern:1,clothing_pattern,Striped,7,71,9.859154929577464
+2014-05-01,clothing_pattern:2,clothing_pattern,Graphics,12,71,16.901408450704224
+2014-05-01,clothing_pattern:3,clothing_pattern,Floral,5,71,7.042253521126761
+2014-05-01,clothing_pattern:4,clothing_pattern,Plaid,2,71,2.816901408450704
+2014-05-01,clothing_pattern:5,clothing_pattern,Spotted,3,71,4.225352112676056
+2014-05-01,major_color:0,major_color,Black,19,73,26.027397260273972
+2014-05-01,major_color:1,major_color,Red,1,73,1.36986301369863
+2014-05-01,major_color:2,major_color,White,14,73,19.17808219178082
+2014-05-01,major_color:3,major_color,Blue,7,73,9.58904109589041
+2014-05-01,major_color:4,major_color,Gray,6,73,8.219178082191782
+2014-05-01,major_color:5,major_color,Yellow,1,73,1.36986301369863
+2014-05-01,major_color:6,major_color,More than 1 color,15,73,20.54794520547945
+2014-05-01,major_color:7,major_color,Brown,0,73,0.0
+2014-05-01,major_color:8,major_color,Green,1,73,1.36986301369863
+2014-05-01,major_color:9,major_color,Pink,6,73,8.219178082191782
+2014-05-01,major_color:10,major_color,Orange,2,73,2.73972602739726
+2014-05-01,major_color:11,major_color,Purple,1,73,1.36986301369863
+2014-05-01,major_color:12,major_color,Cyan,0,73,0.0
+2014-05-01,wearing_necktie:0,wearing_necktie,No,92,96,95.83333333333333
+2014-05-01,wearing_necktie:1,wearing_necktie,Yes,4,96,4.166666666666667
+2014-05-01,collar_presence:0,collar_presence,No,72,90,80.0
+2014-05-01,collar_presence:1,collar_presence,Yes,18,90,20.0
+2014-05-01,wearing_scarf:0,wearing_scarf,No,93,95,97.89473684210526
+2014-05-01,wearing_scarf:1,wearing_scarf,Yes,2,95,2.1052631578947367
+2014-05-01,sleeve_length:0,sleeve_length,Short sleeve,24,87,27.586206896551722
+2014-05-01,sleeve_length:1,sleeve_length,Long sleeve,41,87,47.12643678160919
+2014-05-01,sleeve_length:2,sleeve_length,No sleeve,22,87,25.28735632183908
+2014-05-01,neckline_shape:0,neckline_shape,Round,44,78,56.41025641025641
+2014-05-01,neckline_shape:1,neckline_shape,Folded,23,78,29.487179487179485
+2014-05-01,neckline_shape:2,neckline_shape,V-shape,11,78,14.102564102564102
+2014-05-01,clothing_category:0,clothing_category,Dress,13,64,20.3125
+2014-05-01,clothing_category:1,clothing_category,Outerwear,9,64,14.0625
+2014-05-01,clothing_category:2,clothing_category,T-shirt,8,64,12.5
+2014-05-01,clothing_category:3,clothing_category,Suit,4,64,6.25
+2014-05-01,clothing_category:4,clothing_category,Shirt,19,64,29.6875
+2014-05-01,clothing_category:5,clothing_category,Sweater,3,64,4.6875
+2014-05-01,clothing_category:6,clothing_category,Tank top,8,64,12.5
+2014-05-01,wearing_jacket:0,wearing_jacket,No,73,92,79.34782608695652
+2014-05-01,wearing_jacket:1,wearing_jacket,Yes,19,92,20.652173913043477
+2014-05-01,wearing_hat:0,wearing_hat,No,86,94,91.48936170212765
+2014-05-01,wearing_hat:1,wearing_hat,Yes,8,94,8.51063829787234
+2014-05-01,wearing_glasses:0,wearing_glasses,No,86,93,92.47311827956989
+2014-05-01,wearing_glasses:1,wearing_glasses,Yes,7,93,7.526881720430108
+2014-05-01,multiple_layers:0,multiple_layers,One layer,58,89,65.1685393258427
+2014-05-01,multiple_layers:1,multiple_layers,Multiple layers,31,89,34.831460674157306
+2014-06-01,clothing_pattern:0,clothing_pattern,Solid,41,60,68.33333333333333
+2014-06-01,clothing_pattern:1,clothing_pattern,Striped,3,60,5.0
+2014-06-01,clothing_pattern:2,clothing_pattern,Graphics,13,60,21.666666666666668
+2014-06-01,clothing_pattern:3,clothing_pattern,Floral,3,60,5.0
+2014-06-01,clothing_pattern:4,clothing_pattern,Plaid,0,60,0.0
+2014-06-01,clothing_pattern:5,clothing_pattern,Spotted,0,60,0.0
+2014-06-01,major_color:0,major_color,Black,24,56,42.857142857142854
+2014-06-01,major_color:1,major_color,Red,1,56,1.7857142857142858
+2014-06-01,major_color:2,major_color,White,12,56,21.428571428571427
+2014-06-01,major_color:3,major_color,Blue,5,56,8.928571428571429
+2014-06-01,major_color:4,major_color,Gray,1,56,1.7857142857142858
+2014-06-01,major_color:5,major_color,Yellow,1,56,1.7857142857142858
+2014-06-01,major_color:6,major_color,More than 1 color,4,56,7.142857142857143
+2014-06-01,major_color:7,major_color,Brown,1,56,1.7857142857142858
+2014-06-01,major_color:8,major_color,Green,2,56,3.5714285714285716
+2014-06-01,major_color:9,major_color,Pink,4,56,7.142857142857143
+2014-06-01,major_color:10,major_color,Orange,0,56,0.0
+2014-06-01,major_color:11,major_color,Purple,1,56,1.7857142857142858
+2014-06-01,major_color:12,major_color,Cyan,0,56,0.0
+2014-06-01,wearing_necktie:0,wearing_necktie,No,65,65,100.0
+2014-06-01,wearing_necktie:1,wearing_necktie,Yes,0,65,0.0
+2014-06-01,collar_presence:0,collar_presence,No,51,65,78.46153846153847
+2014-06-01,collar_presence:1,collar_presence,Yes,14,65,21.53846153846154
+2014-06-01,wearing_scarf:0,wearing_scarf,No,65,65,100.0
+2014-06-01,wearing_scarf:1,wearing_scarf,Yes,0,65,0.0
+2014-06-01,sleeve_length:0,sleeve_length,Short sleeve,24,60,40.0
+2014-06-01,sleeve_length:1,sleeve_length,Long sleeve,25,60,41.666666666666664
+2014-06-01,sleeve_length:2,sleeve_length,No sleeve,11,60,18.333333333333332
+2014-06-01,neckline_shape:0,neckline_shape,Round,32,53,60.37735849056604
+2014-06-01,neckline_shape:1,neckline_shape,Folded,14,53,26.41509433962264
+2014-06-01,neckline_shape:2,neckline_shape,V-shape,7,53,13.20754716981132
+2014-06-01,clothing_category:0,clothing_category,Dress,9,52,17.307692307692307
+2014-06-01,clothing_category:1,clothing_category,Outerwear,2,52,3.8461538461538463
+2014-06-01,clothing_category:2,clothing_category,T-shirt,25,52,48.07692307692308
+2014-06-01,clothing_category:3,clothing_category,Suit,2,52,3.8461538461538463
+2014-06-01,clothing_category:4,clothing_category,Shirt,11,52,21.153846153846153
+2014-06-01,clothing_category:5,clothing_category,Sweater,0,52,0.0
+2014-06-01,clothing_category:6,clothing_category,Tank top,3,52,5.769230769230769
+2014-06-01,wearing_jacket:0,wearing_jacket,No,61,66,92.42424242424242
+2014-06-01,wearing_jacket:1,wearing_jacket,Yes,5,66,7.575757575757576
+2014-06-01,wearing_hat:0,wearing_hat,No,60,66,90.9090909090909
+2014-06-01,wearing_hat:1,wearing_hat,Yes,6,66,9.090909090909092
+2014-06-01,wearing_glasses:0,wearing_glasses,No,56,64,87.5
+2014-06-01,wearing_glasses:1,wearing_glasses,Yes,8,64,12.5
+2014-06-01,multiple_layers:0,multiple_layers,One layer,53,64,82.8125
+2014-06-01,multiple_layers:1,multiple_layers,Multiple layers,11,64,17.1875
+2014-07-01,clothing_pattern:0,clothing_pattern,Solid,40,52,76.92307692307692
+2014-07-01,clothing_pattern:1,clothing_pattern,Striped,1,52,1.9230769230769231
+2014-07-01,clothing_pattern:2,clothing_pattern,Graphics,7,52,13.461538461538462
+2014-07-01,clothing_pattern:3,clothing_pattern,Floral,2,52,3.8461538461538463
+2014-07-01,clothing_pattern:4,clothing_pattern,Plaid,2,52,3.8461538461538463
+2014-07-01,clothing_pattern:5,clothing_pattern,Spotted,0,52,0.0
+2014-07-01,major_color:0,major_color,Black,15,48,31.25
+2014-07-01,major_color:1,major_color,Red,3,48,6.25
+2014-07-01,major_color:2,major_color,White,9,48,18.75
+2014-07-01,major_color:3,major_color,Blue,5,48,10.416666666666666
+2014-07-01,major_color:4,major_color,Gray,1,48,2.0833333333333335
+2014-07-01,major_color:5,major_color,Yellow,4,48,8.333333333333334
+2014-07-01,major_color:6,major_color,More than 1 color,6,48,12.5
+2014-07-01,major_color:7,major_color,Brown,0,48,0.0
+2014-07-01,major_color:8,major_color,Green,1,48,2.0833333333333335
+2014-07-01,major_color:9,major_color,Pink,4,48,8.333333333333334
+2014-07-01,major_color:10,major_color,Orange,0,48,0.0
+2014-07-01,major_color:11,major_color,Purple,0,48,0.0
+2014-07-01,major_color:12,major_color,Cyan,0,48,0.0
+2014-07-01,wearing_necktie:0,wearing_necktie,No,55,57,96.49122807017544
+2014-07-01,wearing_necktie:1,wearing_necktie,Yes,2,57,3.508771929824561
+2014-07-01,collar_presence:0,collar_presence,No,48,57,84.21052631578948
+2014-07-01,collar_presence:1,collar_presence,Yes,9,57,15.789473684210526
+2014-07-01,wearing_scarf:0,wearing_scarf,No,56,57,98.24561403508773
+2014-07-01,wearing_scarf:1,wearing_scarf,Yes,1,57,1.7543859649122806
+2014-07-01,sleeve_length:0,sleeve_length,Short sleeve,23,53,43.39622641509434
+2014-07-01,sleeve_length:1,sleeve_length,Long sleeve,11,53,20.754716981132077
+2014-07-01,sleeve_length:2,sleeve_length,No sleeve,19,53,35.84905660377358
+2014-07-01,neckline_shape:0,neckline_shape,Round,32,48,66.66666666666667
+2014-07-01,neckline_shape:1,neckline_shape,Folded,9,48,18.75
+2014-07-01,neckline_shape:2,neckline_shape,V-shape,7,48,14.583333333333334
+2014-07-01,clothing_category:0,clothing_category,Dress,8,42,19.047619047619047
+2014-07-01,clothing_category:1,clothing_category,Outerwear,1,42,2.380952380952381
+2014-07-01,clothing_category:2,clothing_category,T-shirt,14,42,33.333333333333336
+2014-07-01,clothing_category:3,clothing_category,Suit,3,42,7.142857142857143
+2014-07-01,clothing_category:4,clothing_category,Shirt,7,42,16.666666666666668
+2014-07-01,clothing_category:5,clothing_category,Sweater,0,42,0.0
+2014-07-01,clothing_category:6,clothing_category,Tank top,9,42,21.428571428571427
+2014-07-01,wearing_jacket:0,wearing_jacket,No,52,57,91.2280701754386
+2014-07-01,wearing_jacket:1,wearing_jacket,Yes,5,57,8.771929824561404
+2014-07-01,wearing_hat:0,wearing_hat,No,50,57,87.71929824561404
+2014-07-01,wearing_hat:1,wearing_hat,Yes,7,57,12.280701754385966
+2014-07-01,wearing_glasses:0,wearing_glasses,No,51,57,89.47368421052632
+2014-07-01,wearing_glasses:1,wearing_glasses,Yes,6,57,10.526315789473685
+2014-07-01,multiple_layers:0,multiple_layers,One layer,45,54,83.33333333333333
+2014-07-01,multiple_layers:1,multiple_layers,Multiple layers,9,54,16.666666666666668
+2014-08-01,clothing_pattern:0,clothing_pattern,Solid,35,62,56.45161290322581
+2014-08-01,clothing_pattern:1,clothing_pattern,Striped,4,62,6.451612903225806
+2014-08-01,clothing_pattern:2,clothing_pattern,Graphics,16,62,25.806451612903224
+2014-08-01,clothing_pattern:3,clothing_pattern,Floral,5,62,8.064516129032258
+2014-08-01,clothing_pattern:4,clothing_pattern,Plaid,2,62,3.225806451612903
+2014-08-01,clothing_pattern:5,clothing_pattern,Spotted,0,62,0.0
+2014-08-01,major_color:0,major_color,Black,18,51,35.294117647058826
+2014-08-01,major_color:1,major_color,Red,0,51,0.0
+2014-08-01,major_color:2,major_color,White,14,51,27.45098039215686
+2014-08-01,major_color:3,major_color,Blue,4,51,7.8431372549019605
+2014-08-01,major_color:4,major_color,Gray,4,51,7.8431372549019605
+2014-08-01,major_color:5,major_color,Yellow,1,51,1.9607843137254901
+2014-08-01,major_color:6,major_color,More than 1 color,8,51,15.686274509803921
+2014-08-01,major_color:7,major_color,Brown,0,51,0.0
+2014-08-01,major_color:8,major_color,Green,1,51,1.9607843137254901
+2014-08-01,major_color:9,major_color,Pink,1,51,1.9607843137254901
+2014-08-01,major_color:10,major_color,Orange,0,51,0.0
+2014-08-01,major_color:11,major_color,Purple,0,51,0.0
+2014-08-01,major_color:12,major_color,Cyan,0,51,0.0
+2014-08-01,wearing_necktie:0,wearing_necktie,No,69,72,95.83333333333333
+2014-08-01,wearing_necktie:1,wearing_necktie,Yes,3,72,4.166666666666667
+2014-08-01,collar_presence:0,collar_presence,No,58,73,79.45205479452055
+2014-08-01,collar_presence:1,collar_presence,Yes,15,73,20.54794520547945
+2014-08-01,wearing_scarf:0,wearing_scarf,No,73,73,100.0
+2014-08-01,wearing_scarf:1,wearing_scarf,Yes,0,73,0.0
+2014-08-01,sleeve_length:0,sleeve_length,Short sleeve,19,67,28.35820895522388
+2014-08-01,sleeve_length:1,sleeve_length,Long sleeve,14,67,20.895522388059703
+2014-08-01,sleeve_length:2,sleeve_length,No sleeve,34,67,50.74626865671642
+2014-08-01,neckline_shape:0,neckline_shape,Round,41,58,70.6896551724138
+2014-08-01,neckline_shape:1,neckline_shape,Folded,10,58,17.24137931034483
+2014-08-01,neckline_shape:2,neckline_shape,V-shape,7,58,12.068965517241379
+2014-08-01,clothing_category:0,clothing_category,Dress,12,60,20.0
+2014-08-01,clothing_category:1,clothing_category,Outerwear,4,60,6.666666666666667
+2014-08-01,clothing_category:2,clothing_category,T-shirt,17,60,28.333333333333332
+2014-08-01,clothing_category:3,clothing_category,Suit,3,60,5.0
+2014-08-01,clothing_category:4,clothing_category,Shirt,9,60,15.0
+2014-08-01,clothing_category:5,clothing_category,Sweater,1,60,1.6666666666666667
+2014-08-01,clothing_category:6,clothing_category,Tank top,14,60,23.333333333333332
+2014-08-01,wearing_jacket:0,wearing_jacket,No,63,73,86.3013698630137
+2014-08-01,wearing_jacket:1,wearing_jacket,Yes,10,73,13.698630136986301
+2014-08-01,wearing_hat:0,wearing_hat,No,65,72,90.27777777777777
+2014-08-01,wearing_hat:1,wearing_hat,Yes,7,72,9.722222222222221
+2014-08-01,wearing_glasses:0,wearing_glasses,No,60,71,84.50704225352112
+2014-08-01,wearing_glasses:1,wearing_glasses,Yes,11,71,15.492957746478874
+2014-08-01,multiple_layers:0,multiple_layers,One layer,56,72,77.77777777777777
+2014-08-01,multiple_layers:1,multiple_layers,Multiple layers,16,72,22.22222222222222
+2014-09-01,clothing_pattern:0,clothing_pattern,Solid,35,54,64.81481481481481
+2014-09-01,clothing_pattern:1,clothing_pattern,Striped,1,54,1.8518518518518519
+2014-09-01,clothing_pattern:2,clothing_pattern,Graphics,11,54,20.37037037037037
+2014-09-01,clothing_pattern:3,clothing_pattern,Floral,4,54,7.407407407407407
+2014-09-01,clothing_pattern:4,clothing_pattern,Plaid,2,54,3.7037037037037037
+2014-09-01,clothing_pattern:5,clothing_pattern,Spotted,1,54,1.8518518518518519
+2014-09-01,major_color:0,major_color,Black,15,50,30.0
+2014-09-01,major_color:1,major_color,Red,2,50,4.0
+2014-09-01,major_color:2,major_color,White,16,50,32.0
+2014-09-01,major_color:3,major_color,Blue,9,50,18.0
+2014-09-01,major_color:4,major_color,Gray,1,50,2.0
+2014-09-01,major_color:5,major_color,Yellow,0,50,0.0
+2014-09-01,major_color:6,major_color,More than 1 color,4,50,8.0
+2014-09-01,major_color:7,major_color,Brown,0,50,0.0
+2014-09-01,major_color:8,major_color,Green,1,50,2.0
+2014-09-01,major_color:9,major_color,Pink,1,50,2.0
+2014-09-01,major_color:10,major_color,Orange,1,50,2.0
+2014-09-01,major_color:11,major_color,Purple,0,50,0.0
+2014-09-01,major_color:12,major_color,Cyan,0,50,0.0
+2014-09-01,wearing_necktie:0,wearing_necktie,No,59,64,92.1875
+2014-09-01,wearing_necktie:1,wearing_necktie,Yes,5,64,7.8125
+2014-09-01,collar_presence:0,collar_presence,No,49,62,79.03225806451613
+2014-09-01,collar_presence:1,collar_presence,Yes,13,62,20.967741935483872
+2014-09-01,wearing_scarf:0,wearing_scarf,No,63,64,98.4375
+2014-09-01,wearing_scarf:1,wearing_scarf,Yes,1,64,1.5625
+2014-09-01,sleeve_length:0,sleeve_length,Short sleeve,22,62,35.483870967741936
+2014-09-01,sleeve_length:1,sleeve_length,Long sleeve,26,62,41.935483870967744
+2014-09-01,sleeve_length:2,sleeve_length,No sleeve,14,62,22.580645161290324
+2014-09-01,neckline_shape:0,neckline_shape,Round,20,50,40.0
+2014-09-01,neckline_shape:1,neckline_shape,Folded,17,50,34.0
+2014-09-01,neckline_shape:2,neckline_shape,V-shape,13,50,26.0
+2014-09-01,clothing_category:0,clothing_category,Dress,9,46,19.565217391304348
+2014-09-01,clothing_category:1,clothing_category,Outerwear,5,46,10.869565217391305
+2014-09-01,clothing_category:2,clothing_category,T-shirt,12,46,26.08695652173913
+2014-09-01,clothing_category:3,clothing_category,Suit,5,46,10.869565217391305
+2014-09-01,clothing_category:4,clothing_category,Shirt,8,46,17.391304347826086
+2014-09-01,clothing_category:5,clothing_category,Sweater,1,46,2.1739130434782608
+2014-09-01,clothing_category:6,clothing_category,Tank top,6,46,13.043478260869565
+2014-09-01,wearing_jacket:0,wearing_jacket,No,51,64,79.6875
+2014-09-01,wearing_jacket:1,wearing_jacket,Yes,13,64,20.3125
+2014-09-01,wearing_hat:0,wearing_hat,No,56,62,90.3225806451613
+2014-09-01,wearing_hat:1,wearing_hat,Yes,6,62,9.67741935483871
+2014-09-01,wearing_glasses:0,wearing_glasses,No,58,63,92.06349206349206
+2014-09-01,wearing_glasses:1,wearing_glasses,Yes,5,63,7.936507936507937
+2014-09-01,multiple_layers:0,multiple_layers,One layer,48,61,78.68852459016394
+2014-09-01,multiple_layers:1,multiple_layers,Multiple layers,13,61,21.311475409836067
+2014-10-01,clothing_pattern:0,clothing_pattern,Solid,32,51,62.745098039215684
+2014-10-01,clothing_pattern:1,clothing_pattern,Striped,4,51,7.8431372549019605
+2014-10-01,clothing_pattern:2,clothing_pattern,Graphics,11,51,21.568627450980394
+2014-10-01,clothing_pattern:3,clothing_pattern,Floral,2,51,3.9215686274509802
+2014-10-01,clothing_pattern:4,clothing_pattern,Plaid,2,51,3.9215686274509802
+2014-10-01,clothing_pattern:5,clothing_pattern,Spotted,0,51,0.0
+2014-10-01,major_color:0,major_color,Black,10,45,22.22222222222222
+2014-10-01,major_color:1,major_color,Red,5,45,11.11111111111111
+2014-10-01,major_color:2,major_color,White,6,45,13.333333333333334
+2014-10-01,major_color:3,major_color,Blue,8,45,17.77777777777778
+2014-10-01,major_color:4,major_color,Gray,6,45,13.333333333333334
+2014-10-01,major_color:5,major_color,Yellow,1,45,2.2222222222222223
+2014-10-01,major_color:6,major_color,More than 1 color,5,45,11.11111111111111
+2014-10-01,major_color:7,major_color,Brown,0,45,0.0
+2014-10-01,major_color:8,major_color,Green,3,45,6.666666666666667
+2014-10-01,major_color:9,major_color,Pink,1,45,2.2222222222222223
+2014-10-01,major_color:10,major_color,Orange,0,45,0.0
+2014-10-01,major_color:11,major_color,Purple,0,45,0.0
+2014-10-01,major_color:12,major_color,Cyan,0,45,0.0
+2014-10-01,wearing_necktie:0,wearing_necktie,No,58,59,98.30508474576271
+2014-10-01,wearing_necktie:1,wearing_necktie,Yes,1,59,1.694915254237288
+2014-10-01,collar_presence:0,collar_presence,No,42,55,76.36363636363636
+2014-10-01,collar_presence:1,collar_presence,Yes,13,55,23.636363636363637
+2014-10-01,wearing_scarf:0,wearing_scarf,No,56,58,96.55172413793103
+2014-10-01,wearing_scarf:1,wearing_scarf,Yes,2,58,3.4482758620689653
+2014-10-01,sleeve_length:0,sleeve_length,Short sleeve,12,52,23.076923076923077
+2014-10-01,sleeve_length:1,sleeve_length,Long sleeve,31,52,59.61538461538461
+2014-10-01,sleeve_length:2,sleeve_length,No sleeve,9,52,17.307692307692307
+2014-10-01,neckline_shape:0,neckline_shape,Round,21,42,50.0
+2014-10-01,neckline_shape:1,neckline_shape,Folded,14,42,33.333333333333336
+2014-10-01,neckline_shape:2,neckline_shape,V-shape,7,42,16.666666666666668
+2014-10-01,clothing_category:0,clothing_category,Dress,3,42,7.142857142857143
+2014-10-01,clothing_category:1,clothing_category,Outerwear,13,42,30.952380952380953
+2014-10-01,clothing_category:2,clothing_category,T-shirt,10,42,23.80952380952381
+2014-10-01,clothing_category:3,clothing_category,Suit,2,42,4.761904761904762
+2014-10-01,clothing_category:4,clothing_category,Shirt,8,42,19.047619047619047
+2014-10-01,clothing_category:5,clothing_category,Sweater,2,42,4.761904761904762
+2014-10-01,clothing_category:6,clothing_category,Tank top,4,42,9.523809523809524
+2014-10-01,wearing_jacket:0,wearing_jacket,No,42,58,72.41379310344827
+2014-10-01,wearing_jacket:1,wearing_jacket,Yes,16,58,27.586206896551722
+2014-10-01,wearing_hat:0,wearing_hat,No,53,57,92.98245614035088
+2014-10-01,wearing_hat:1,wearing_hat,Yes,4,57,7.017543859649122
+2014-10-01,wearing_glasses:0,wearing_glasses,No,49,57,85.96491228070175
+2014-10-01,wearing_glasses:1,wearing_glasses,Yes,8,57,14.035087719298245
+2014-10-01,multiple_layers:0,multiple_layers,One layer,28,55,50.90909090909091
+2014-10-01,multiple_layers:1,multiple_layers,Multiple layers,27,55,49.09090909090909
+2014-11-01,clothing_pattern:0,clothing_pattern,Solid,53,70,75.71428571428571
+2014-11-01,clothing_pattern:1,clothing_pattern,Striped,1,70,1.4285714285714286
+2014-11-01,clothing_pattern:2,clothing_pattern,Graphics,10,70,14.285714285714286
+2014-11-01,clothing_pattern:3,clothing_pattern,Floral,4,70,5.714285714285714
+2014-11-01,clothing_pattern:4,clothing_pattern,Plaid,2,70,2.857142857142857
+2014-11-01,clothing_pattern:5,clothing_pattern,Spotted,0,70,0.0
+2014-11-01,major_color:0,major_color,Black,18,62,29.032258064516128
+2014-11-01,major_color:1,major_color,Red,6,62,9.67741935483871
+2014-11-01,major_color:2,major_color,White,10,62,16.129032258064516
+2014-11-01,major_color:3,major_color,Blue,5,62,8.064516129032258
+2014-11-01,major_color:4,major_color,Gray,7,62,11.290322580645162
+2014-11-01,major_color:5,major_color,Yellow,1,62,1.6129032258064515
+2014-11-01,major_color:6,major_color,More than 1 color,7,62,11.290322580645162
+2014-11-01,major_color:7,major_color,Brown,0,62,0.0
+2014-11-01,major_color:8,major_color,Green,2,62,3.225806451612903
+2014-11-01,major_color:9,major_color,Pink,4,62,6.451612903225806
+2014-11-01,major_color:10,major_color,Orange,1,62,1.6129032258064515
+2014-11-01,major_color:11,major_color,Purple,1,62,1.6129032258064515
+2014-11-01,major_color:12,major_color,Cyan,0,62,0.0
+2014-11-01,wearing_necktie:0,wearing_necktie,No,77,81,95.06172839506173
+2014-11-01,wearing_necktie:1,wearing_necktie,Yes,4,81,4.938271604938271
+2014-11-01,collar_presence:0,collar_presence,No,55,78,70.51282051282051
+2014-11-01,collar_presence:1,collar_presence,Yes,23,78,29.487179487179485
+2014-11-01,wearing_scarf:0,wearing_scarf,No,80,82,97.5609756097561
+2014-11-01,wearing_scarf:1,wearing_scarf,Yes,2,82,2.4390243902439024
+2014-11-01,sleeve_length:0,sleeve_length,Short sleeve,21,79,26.582278481012658
+2014-11-01,sleeve_length:1,sleeve_length,Long sleeve,43,79,54.43037974683544
+2014-11-01,sleeve_length:2,sleeve_length,No sleeve,15,79,18.9873417721519
+2014-11-01,neckline_shape:0,neckline_shape,Round,33,67,49.25373134328358
+2014-11-01,neckline_shape:1,neckline_shape,Folded,25,67,37.3134328358209
+2014-11-01,neckline_shape:2,neckline_shape,V-shape,9,67,13.432835820895523
+2014-11-01,clothing_category:0,clothing_category,Dress,9,65,13.846153846153847
+2014-11-01,clothing_category:1,clothing_category,Outerwear,17,65,26.153846153846153
+2014-11-01,clothing_category:2,clothing_category,T-shirt,12,65,18.46153846153846
+2014-11-01,clothing_category:3,clothing_category,Suit,5,65,7.6923076923076925
+2014-11-01,clothing_category:4,clothing_category,Shirt,16,65,24.615384615384617
+2014-11-01,clothing_category:5,clothing_category,Sweater,0,65,0.0
+2014-11-01,clothing_category:6,clothing_category,Tank top,6,65,9.23076923076923
+2014-11-01,wearing_jacket:0,wearing_jacket,No,56,81,69.1358024691358
+2014-11-01,wearing_jacket:1,wearing_jacket,Yes,25,81,30.864197530864196
+2014-11-01,wearing_hat:0,wearing_hat,No,70,80,87.5
+2014-11-01,wearing_hat:1,wearing_hat,Yes,10,80,12.5
+2014-11-01,wearing_glasses:0,wearing_glasses,No,76,81,93.82716049382717
+2014-11-01,wearing_glasses:1,wearing_glasses,Yes,5,81,6.172839506172839
+2014-11-01,multiple_layers:0,multiple_layers,One layer,47,82,57.31707317073171
+2014-11-01,multiple_layers:1,multiple_layers,Multiple layers,35,82,42.68292682926829
+2014-12-01,clothing_pattern:0,clothing_pattern,Solid,59,74,79.72972972972973
+2014-12-01,clothing_pattern:1,clothing_pattern,Striped,1,74,1.3513513513513513
+2014-12-01,clothing_pattern:2,clothing_pattern,Graphics,12,74,16.216216216216218
+2014-12-01,clothing_pattern:3,clothing_pattern,Floral,0,74,0.0
+2014-12-01,clothing_pattern:4,clothing_pattern,Plaid,2,74,2.7027027027027026
+2014-12-01,clothing_pattern:5,clothing_pattern,Spotted,0,74,0.0
+2014-12-01,major_color:0,major_color,Black,28,57,49.12280701754386
+2014-12-01,major_color:1,major_color,Red,3,57,5.2631578947368425
+2014-12-01,major_color:2,major_color,White,9,57,15.789473684210526
+2014-12-01,major_color:3,major_color,Blue,2,57,3.508771929824561
+2014-12-01,major_color:4,major_color,Gray,4,57,7.017543859649122
+2014-12-01,major_color:5,major_color,Yellow,0,57,0.0
+2014-12-01,major_color:6,major_color,More than 1 color,4,57,7.017543859649122
+2014-12-01,major_color:7,major_color,Brown,2,57,3.508771929824561
+2014-12-01,major_color:8,major_color,Green,5,57,8.771929824561404
+2014-12-01,major_color:9,major_color,Pink,0,57,0.0
+2014-12-01,major_color:10,major_color,Orange,0,57,0.0
+2014-12-01,major_color:11,major_color,Purple,0,57,0.0
+2014-12-01,major_color:12,major_color,Cyan,0,57,0.0
+2014-12-01,wearing_necktie:0,wearing_necktie,No,75,79,94.9367088607595
+2014-12-01,wearing_necktie:1,wearing_necktie,Yes,4,79,5.063291139240507
+2014-12-01,collar_presence:0,collar_presence,No,54,71,76.05633802816901
+2014-12-01,collar_presence:1,collar_presence,Yes,17,71,23.943661971830984
+2014-12-01,wearing_scarf:0,wearing_scarf,No,71,77,92.20779220779221
+2014-12-01,wearing_scarf:1,wearing_scarf,Yes,6,77,7.792207792207792
+2014-12-01,sleeve_length:0,sleeve_length,Short sleeve,7,70,10.0
+2014-12-01,sleeve_length:1,sleeve_length,Long sleeve,52,70,74.28571428571429
+2014-12-01,sleeve_length:2,sleeve_length,No sleeve,11,70,15.714285714285714
+2014-12-01,neckline_shape:0,neckline_shape,Round,25,52,48.07692307692308
+2014-12-01,neckline_shape:1,neckline_shape,Folded,21,52,40.38461538461539
+2014-12-01,neckline_shape:2,neckline_shape,V-shape,6,52,11.538461538461538
+2014-12-01,clothing_category:0,clothing_category,Dress,11,61,18.0327868852459
+2014-12-01,clothing_category:1,clothing_category,Outerwear,22,61,36.0655737704918
+2014-12-01,clothing_category:2,clothing_category,T-shirt,8,61,13.114754098360656
+2014-12-01,clothing_category:3,clothing_category,Suit,2,61,3.278688524590164
+2014-12-01,clothing_category:4,clothing_category,Shirt,7,61,11.475409836065573
+2014-12-01,clothing_category:5,clothing_category,Sweater,9,61,14.754098360655737
+2014-12-01,clothing_category:6,clothing_category,Tank top,2,61,3.278688524590164
+2014-12-01,wearing_jacket:0,wearing_jacket,No,51,76,67.10526315789474
+2014-12-01,wearing_jacket:1,wearing_jacket,Yes,25,76,32.89473684210526
+2014-12-01,wearing_hat:0,wearing_hat,No,67,77,87.01298701298701
+2014-12-01,wearing_hat:1,wearing_hat,Yes,10,77,12.987012987012987
+2014-12-01,wearing_glasses:0,wearing_glasses,No,72,78,92.3076923076923
+2014-12-01,wearing_glasses:1,wearing_glasses,Yes,6,78,7.6923076923076925
+2014-12-01,multiple_layers:0,multiple_layers,One layer,38,73,52.054794520547944
+2014-12-01,multiple_layers:1,multiple_layers,Multiple layers,35,73,47.945205479452056
+2015-01-01,clothing_pattern:0,clothing_pattern,Solid,36,48,75.0
+2015-01-01,clothing_pattern:1,clothing_pattern,Striped,2,48,4.166666666666667
+2015-01-01,clothing_pattern:2,clothing_pattern,Graphics,6,48,12.5
+2015-01-01,clothing_pattern:3,clothing_pattern,Floral,2,48,4.166666666666667
+2015-01-01,clothing_pattern:4,clothing_pattern,Plaid,2,48,4.166666666666667
+2015-01-01,clothing_pattern:5,clothing_pattern,Spotted,0,48,0.0
+2015-01-01,major_color:0,major_color,Black,17,47,36.170212765957444
+2015-01-01,major_color:1,major_color,Red,2,47,4.25531914893617
+2015-01-01,major_color:2,major_color,White,4,47,8.51063829787234
+2015-01-01,major_color:3,major_color,Blue,11,47,23.404255319148938
+2015-01-01,major_color:4,major_color,Gray,3,47,6.382978723404255
+2015-01-01,major_color:5,major_color,Yellow,1,47,2.127659574468085
+2015-01-01,major_color:6,major_color,More than 1 color,5,47,10.638297872340425
+2015-01-01,major_color:7,major_color,Brown,3,47,6.382978723404255
+2015-01-01,major_color:8,major_color,Green,0,47,0.0
+2015-01-01,major_color:9,major_color,Pink,0,47,0.0
+2015-01-01,major_color:10,major_color,Orange,0,47,0.0
+2015-01-01,major_color:11,major_color,Purple,1,47,2.127659574468085
+2015-01-01,major_color:12,major_color,Cyan,0,47,0.0
+2015-01-01,wearing_necktie:0,wearing_necktie,No,55,58,94.82758620689656
+2015-01-01,wearing_necktie:1,wearing_necktie,Yes,3,58,5.172413793103448
+2015-01-01,collar_presence:0,collar_presence,No,34,55,61.81818181818182
+2015-01-01,collar_presence:1,collar_presence,Yes,21,55,38.18181818181818
+2015-01-01,wearing_scarf:0,wearing_scarf,No,56,58,96.55172413793103
+2015-01-01,wearing_scarf:1,wearing_scarf,Yes,2,58,3.4482758620689653
+2015-01-01,sleeve_length:0,sleeve_length,Short sleeve,12,58,20.689655172413794
+2015-01-01,sleeve_length:1,sleeve_length,Long sleeve,40,58,68.96551724137932
+2015-01-01,sleeve_length:2,sleeve_length,No sleeve,6,58,10.344827586206897
+2015-01-01,neckline_shape:0,neckline_shape,Round,18,43,41.86046511627907
+2015-01-01,neckline_shape:1,neckline_shape,Folded,18,43,41.86046511627907
+2015-01-01,neckline_shape:2,neckline_shape,V-shape,7,43,16.27906976744186
+2015-01-01,clothing_category:0,clothing_category,Dress,1,48,2.0833333333333335
+2015-01-01,clothing_category:1,clothing_category,Outerwear,15,48,31.25
+2015-01-01,clothing_category:2,clothing_category,T-shirt,8,48,16.666666666666668
+2015-01-01,clothing_category:3,clothing_category,Suit,5,48,10.416666666666666
+2015-01-01,clothing_category:4,clothing_category,Shirt,13,48,27.083333333333332
+2015-01-01,clothing_category:5,clothing_category,Sweater,4,48,8.333333333333334
+2015-01-01,clothing_category:6,clothing_category,Tank top,2,48,4.166666666666667
+2015-01-01,wearing_jacket:0,wearing_jacket,No,31,56,55.357142857142854
+2015-01-01,wearing_jacket:1,wearing_jacket,Yes,25,56,44.642857142857146
+2015-01-01,wearing_hat:0,wearing_hat,No,48,57,84.21052631578948
+2015-01-01,wearing_hat:1,wearing_hat,Yes,9,57,15.789473684210526
+2015-01-01,wearing_glasses:0,wearing_glasses,No,53,57,92.98245614035088
+2015-01-01,wearing_glasses:1,wearing_glasses,Yes,4,57,7.017543859649122
+2015-01-01,multiple_layers:0,multiple_layers,One layer,27,55,49.09090909090909
+2015-01-01,multiple_layers:1,multiple_layers,Multiple layers,28,55,50.90909090909091
+2015-02-01,clothing_pattern:0,clothing_pattern,Solid,31,46,67.3913043478261
+2015-02-01,clothing_pattern:1,clothing_pattern,Striped,2,46,4.3478260869565215
+2015-02-01,clothing_pattern:2,clothing_pattern,Graphics,7,46,15.217391304347826
+2015-02-01,clothing_pattern:3,clothing_pattern,Floral,3,46,6.521739130434782
+2015-02-01,clothing_pattern:4,clothing_pattern,Plaid,3,46,6.521739130434782
+2015-02-01,clothing_pattern:5,clothing_pattern,Spotted,0,46,0.0
+2015-02-01,major_color:0,major_color,Black,16,38,42.10526315789474
+2015-02-01,major_color:1,major_color,Red,2,38,5.2631578947368425
+2015-02-01,major_color:2,major_color,White,5,38,13.157894736842104
+2015-02-01,major_color:3,major_color,Blue,4,38,10.526315789473685
+2015-02-01,major_color:4,major_color,Gray,2,38,5.2631578947368425
+2015-02-01,major_color:5,major_color,Yellow,0,38,0.0
+2015-02-01,major_color:6,major_color,More than 1 color,5,38,13.157894736842104
+2015-02-01,major_color:7,major_color,Brown,1,38,2.6315789473684212
+2015-02-01,major_color:8,major_color,Green,0,38,0.0
+2015-02-01,major_color:9,major_color,Pink,1,38,2.6315789473684212
+2015-02-01,major_color:10,major_color,Orange,1,38,2.6315789473684212
+2015-02-01,major_color:11,major_color,Purple,1,38,2.6315789473684212
+2015-02-01,major_color:12,major_color,Cyan,0,38,0.0
+2015-02-01,wearing_necktie:0,wearing_necktie,No,49,49,100.0
+2015-02-01,wearing_necktie:1,wearing_necktie,Yes,0,49,0.0
+2015-02-01,collar_presence:0,collar_presence,No,36,47,76.59574468085107
+2015-02-01,collar_presence:1,collar_presence,Yes,11,47,23.404255319148938
+2015-02-01,wearing_scarf:0,wearing_scarf,No,46,48,95.83333333333333
+2015-02-01,wearing_scarf:1,wearing_scarf,Yes,2,48,4.166666666666667
+2015-02-01,sleeve_length:0,sleeve_length,Short sleeve,6,47,12.76595744680851
+2015-02-01,sleeve_length:1,sleeve_length,Long sleeve,34,47,72.34042553191489
+2015-02-01,sleeve_length:2,sleeve_length,No sleeve,7,47,14.893617021276595
+2015-02-01,neckline_shape:0,neckline_shape,Round,24,40,60.0
+2015-02-01,neckline_shape:1,neckline_shape,Folded,15,40,37.5
+2015-02-01,neckline_shape:2,neckline_shape,V-shape,1,40,2.5
+2015-02-01,clothing_category:0,clothing_category,Dress,5,37,13.513513513513514
+2015-02-01,clothing_category:1,clothing_category,Outerwear,14,37,37.83783783783784
+2015-02-01,clothing_category:2,clothing_category,T-shirt,4,37,10.81081081081081
+2015-02-01,clothing_category:3,clothing_category,Suit,0,37,0.0
+2015-02-01,clothing_category:4,clothing_category,Shirt,9,37,24.324324324324323
+2015-02-01,clothing_category:5,clothing_category,Sweater,2,37,5.405405405405405
+2015-02-01,clothing_category:6,clothing_category,Tank top,3,37,8.108108108108109
+2015-02-01,wearing_jacket:0,wearing_jacket,No,28,48,58.333333333333336
+2015-02-01,wearing_jacket:1,wearing_jacket,Yes,20,48,41.666666666666664
+2015-02-01,wearing_hat:0,wearing_hat,No,42,47,89.36170212765957
+2015-02-01,wearing_hat:1,wearing_hat,Yes,5,47,10.638297872340425
+2015-02-01,wearing_glasses:0,wearing_glasses,No,45,49,91.83673469387755
+2015-02-01,wearing_glasses:1,wearing_glasses,Yes,4,49,8.16326530612245
+2015-02-01,multiple_layers:0,multiple_layers,One layer,25,48,52.083333333333336
+2015-02-01,multiple_layers:1,multiple_layers,Multiple layers,23,48,47.916666666666664
+2015-03-01,clothing_pattern:0,clothing_pattern,Solid,44,59,74.57627118644068
+2015-03-01,clothing_pattern:1,clothing_pattern,Striped,2,59,3.389830508474576
+2015-03-01,clothing_pattern:2,clothing_pattern,Graphics,9,59,15.254237288135593
+2015-03-01,clothing_pattern:3,clothing_pattern,Floral,2,59,3.389830508474576
+2015-03-01,clothing_pattern:4,clothing_pattern,Plaid,1,59,1.694915254237288
+2015-03-01,clothing_pattern:5,clothing_pattern,Spotted,1,59,1.694915254237288
+2015-03-01,major_color:0,major_color,Black,20,52,38.46153846153846
+2015-03-01,major_color:1,major_color,Red,2,52,3.8461538461538463
+2015-03-01,major_color:2,major_color,White,12,52,23.076923076923077
+2015-03-01,major_color:3,major_color,Blue,8,52,15.384615384615385
+2015-03-01,major_color:4,major_color,Gray,3,52,5.769230769230769
+2015-03-01,major_color:5,major_color,Yellow,0,52,0.0
+2015-03-01,major_color:6,major_color,More than 1 color,5,52,9.615384615384615
+2015-03-01,major_color:7,major_color,Brown,1,52,1.9230769230769231
+2015-03-01,major_color:8,major_color,Green,1,52,1.9230769230769231
+2015-03-01,major_color:9,major_color,Pink,0,52,0.0
+2015-03-01,major_color:10,major_color,Orange,0,52,0.0
+2015-03-01,major_color:11,major_color,Purple,0,52,0.0
+2015-03-01,major_color:12,major_color,Cyan,0,52,0.0
+2015-03-01,wearing_necktie:0,wearing_necktie,No,60,63,95.23809523809524
+2015-03-01,wearing_necktie:1,wearing_necktie,Yes,3,63,4.761904761904762
+2015-03-01,collar_presence:0,collar_presence,No,45,61,73.77049180327869
+2015-03-01,collar_presence:1,collar_presence,Yes,16,61,26.229508196721312
+2015-03-01,wearing_scarf:0,wearing_scarf,No,62,63,98.41269841269842
+2015-03-01,wearing_scarf:1,wearing_scarf,Yes,1,63,1.5873015873015872
+2015-03-01,sleeve_length:0,sleeve_length,Short sleeve,14,62,22.580645161290324
+2015-03-01,sleeve_length:1,sleeve_length,Long sleeve,40,62,64.51612903225806
+2015-03-01,sleeve_length:2,sleeve_length,No sleeve,8,62,12.903225806451612
+2015-03-01,neckline_shape:0,neckline_shape,Round,29,54,53.7037037037037
+2015-03-01,neckline_shape:1,neckline_shape,Folded,18,54,33.333333333333336
+2015-03-01,neckline_shape:2,neckline_shape,V-shape,7,54,12.962962962962964
+2015-03-01,clothing_category:0,clothing_category,Dress,7,48,14.583333333333334
+2015-03-01,clothing_category:1,clothing_category,Outerwear,15,48,31.25
+2015-03-01,clothing_category:2,clothing_category,T-shirt,11,48,22.916666666666668
+2015-03-01,clothing_category:3,clothing_category,Suit,4,48,8.333333333333334
+2015-03-01,clothing_category:4,clothing_category,Shirt,8,48,16.666666666666668
+2015-03-01,clothing_category:5,clothing_category,Sweater,1,48,2.0833333333333335
+2015-03-01,clothing_category:6,clothing_category,Tank top,2,48,4.166666666666667
+2015-03-01,wearing_jacket:0,wearing_jacket,No,38,63,60.317460317460316
+2015-03-01,wearing_jacket:1,wearing_jacket,Yes,25,63,39.682539682539684
+2015-03-01,wearing_hat:0,wearing_hat,No,52,62,83.87096774193549
+2015-03-01,wearing_hat:1,wearing_hat,Yes,10,62,16.129032258064516
+2015-03-01,wearing_glasses:0,wearing_glasses,No,59,63,93.65079365079364
+2015-03-01,wearing_glasses:1,wearing_glasses,Yes,4,63,6.349206349206349
+2015-03-01,multiple_layers:0,multiple_layers,One layer,36,63,57.142857142857146
+2015-03-01,multiple_layers:1,multiple_layers,Multiple layers,27,63,42.857142857142854
+2015-04-01,clothing_pattern:0,clothing_pattern,Solid,22,32,68.75
+2015-04-01,clothing_pattern:1,clothing_pattern,Striped,3,32,9.375
+2015-04-01,clothing_pattern:2,clothing_pattern,Graphics,6,32,18.75
+2015-04-01,clothing_pattern:3,clothing_pattern,Floral,1,32,3.125
+2015-04-01,clothing_pattern:4,clothing_pattern,Plaid,0,32,0.0
+2015-04-01,clothing_pattern:5,clothing_pattern,Spotted,0,32,0.0
+2015-04-01,major_color:0,major_color,Black,8,26,30.76923076923077
+2015-04-01,major_color:1,major_color,Red,0,26,0.0
+2015-04-01,major_color:2,major_color,White,3,26,11.538461538461538
+2015-04-01,major_color:3,major_color,Blue,0,26,0.0
+2015-04-01,major_color:4,major_color,Gray,2,26,7.6923076923076925
+2015-04-01,major_color:5,major_color,Yellow,1,26,3.8461538461538463
+2015-04-01,major_color:6,major_color,More than 1 color,4,26,15.384615384615385
+2015-04-01,major_color:7,major_color,Brown,4,26,15.384615384615385
+2015-04-01,major_color:8,major_color,Green,1,26,3.8461538461538463
+2015-04-01,major_color:9,major_color,Pink,2,26,7.6923076923076925
+2015-04-01,major_color:10,major_color,Orange,1,26,3.8461538461538463
+2015-04-01,major_color:11,major_color,Purple,0,26,0.0
+2015-04-01,major_color:12,major_color,Cyan,0,26,0.0
+2015-04-01,wearing_necktie:0,wearing_necktie,No,35,35,100.0
+2015-04-01,wearing_necktie:1,wearing_necktie,Yes,0,35,0.0
+2015-04-01,collar_presence:0,collar_presence,No,29,34,85.29411764705883
+2015-04-01,collar_presence:1,collar_presence,Yes,5,34,14.705882352941176
+2015-04-01,wearing_scarf:0,wearing_scarf,No,34,35,97.14285714285714
+2015-04-01,wearing_scarf:1,wearing_scarf,Yes,1,35,2.857142857142857
+2015-04-01,sleeve_length:0,sleeve_length,Short sleeve,9,31,29.032258064516128
+2015-04-01,sleeve_length:1,sleeve_length,Long sleeve,20,31,64.51612903225806
+2015-04-01,sleeve_length:2,sleeve_length,No sleeve,2,31,6.451612903225806
+2015-04-01,neckline_shape:0,neckline_shape,Round,17,29,58.62068965517241
+2015-04-01,neckline_shape:1,neckline_shape,Folded,6,29,20.689655172413794
+2015-04-01,neckline_shape:2,neckline_shape,V-shape,6,29,20.689655172413794
+2015-04-01,clothing_category:0,clothing_category,Dress,4,29,13.793103448275861
+2015-04-01,clothing_category:1,clothing_category,Outerwear,9,29,31.03448275862069
+2015-04-01,clothing_category:2,clothing_category,T-shirt,9,29,31.03448275862069
+2015-04-01,clothing_category:3,clothing_category,Suit,3,29,10.344827586206897
+2015-04-01,clothing_category:4,clothing_category,Shirt,2,29,6.896551724137931
+2015-04-01,clothing_category:5,clothing_category,Sweater,0,29,0.0
+2015-04-01,clothing_category:6,clothing_category,Tank top,2,29,6.896551724137931
+2015-04-01,wearing_jacket:0,wearing_jacket,No,22,35,62.857142857142854
+2015-04-01,wearing_jacket:1,wearing_jacket,Yes,13,35,37.142857142857146
+2015-04-01,wearing_hat:0,wearing_hat,No,35,35,100.0
+2015-04-01,wearing_hat:1,wearing_hat,Yes,0,35,0.0
+2015-04-01,wearing_glasses:0,wearing_glasses,No,29,35,82.85714285714286
+2015-04-01,wearing_glasses:1,wearing_glasses,Yes,6,35,17.142857142857142
+2015-04-01,multiple_layers:0,multiple_layers,One layer,18,33,54.54545454545455
+2015-04-01,multiple_layers:1,multiple_layers,Multiple layers,15,33,45.45454545454545
+2015-05-01,clothing_pattern:0,clothing_pattern,Solid,30,42,71.42857142857143
+2015-05-01,clothing_pattern:1,clothing_pattern,Striped,1,42,2.380952380952381
+2015-05-01,clothing_pattern:2,clothing_pattern,Graphics,10,42,23.80952380952381
+2015-05-01,clothing_pattern:3,clothing_pattern,Floral,1,42,2.380952380952381
+2015-05-01,clothing_pattern:4,clothing_pattern,Plaid,0,42,0.0
+2015-05-01,clothing_pattern:5,clothing_pattern,Spotted,0,42,0.0
+2015-05-01,major_color:0,major_color,Black,14,35,40.0
+2015-05-01,major_color:1,major_color,Red,4,35,11.428571428571429
+2015-05-01,major_color:2,major_color,White,3,35,8.571428571428571
+2015-05-01,major_color:3,major_color,Blue,4,35,11.428571428571429
+2015-05-01,major_color:4,major_color,Gray,1,35,2.857142857142857
+2015-05-01,major_color:5,major_color,Yellow,4,35,11.428571428571429
+2015-05-01,major_color:6,major_color,More than 1 color,1,35,2.857142857142857
+2015-05-01,major_color:7,major_color,Brown,2,35,5.714285714285714
+2015-05-01,major_color:8,major_color,Green,0,35,0.0
+2015-05-01,major_color:9,major_color,Pink,1,35,2.857142857142857
+2015-05-01,major_color:10,major_color,Orange,0,35,0.0
+2015-05-01,major_color:11,major_color,Purple,0,35,0.0
+2015-05-01,major_color:12,major_color,Cyan,1,35,2.857142857142857
+2015-05-01,wearing_necktie:0,wearing_necktie,No,43,46,93.47826086956522
+2015-05-01,wearing_necktie:1,wearing_necktie,Yes,3,46,6.521739130434782
+2015-05-01,collar_presence:0,collar_presence,No,32,43,74.4186046511628
+2015-05-01,collar_presence:1,collar_presence,Yes,11,43,25.58139534883721
+2015-05-01,wearing_scarf:0,wearing_scarf,No,45,45,100.0
+2015-05-01,wearing_scarf:1,wearing_scarf,Yes,0,45,0.0
+2015-05-01,sleeve_length:0,sleeve_length,Short sleeve,12,42,28.571428571428573
+2015-05-01,sleeve_length:1,sleeve_length,Long sleeve,24,42,57.142857142857146
+2015-05-01,sleeve_length:2,sleeve_length,No sleeve,6,42,14.285714285714286
+2015-05-01,neckline_shape:0,neckline_shape,Round,20,38,52.63157894736842
+2015-05-01,neckline_shape:1,neckline_shape,Folded,14,38,36.8421052631579
+2015-05-01,neckline_shape:2,neckline_shape,V-shape,4,38,10.526315789473685
+2015-05-01,clothing_category:0,clothing_category,Dress,6,35,17.142857142857142
+2015-05-01,clothing_category:1,clothing_category,Outerwear,7,35,20.0
+2015-05-01,clothing_category:2,clothing_category,T-shirt,10,35,28.571428571428573
+2015-05-01,clothing_category:3,clothing_category,Suit,5,35,14.285714285714286
+2015-05-01,clothing_category:4,clothing_category,Shirt,3,35,8.571428571428571
+2015-05-01,clothing_category:5,clothing_category,Sweater,2,35,5.714285714285714
+2015-05-01,clothing_category:6,clothing_category,Tank top,2,35,5.714285714285714
+2015-05-01,wearing_jacket:0,wearing_jacket,No,31,44,70.45454545454545
+2015-05-01,wearing_jacket:1,wearing_jacket,Yes,13,44,29.545454545454547
+2015-05-01,wearing_hat:0,wearing_hat,No,42,46,91.30434782608695
+2015-05-01,wearing_hat:1,wearing_hat,Yes,4,46,8.695652173913043
+2015-05-01,wearing_glasses:0,wearing_glasses,No,37,45,82.22222222222223
+2015-05-01,wearing_glasses:1,wearing_glasses,Yes,8,45,17.77777777777778
+2015-05-01,multiple_layers:0,multiple_layers,One layer,26,45,57.77777777777778
+2015-05-01,multiple_layers:1,multiple_layers,Multiple layers,19,45,42.22222222222222
+2015-06-01,clothing_pattern:0,clothing_pattern,Solid,23,31,74.19354838709677
+2015-06-01,clothing_pattern:1,clothing_pattern,Striped,3,31,9.67741935483871
+2015-06-01,clothing_pattern:2,clothing_pattern,Graphics,3,31,9.67741935483871
+2015-06-01,clothing_pattern:3,clothing_pattern,Floral,1,31,3.225806451612903
+2015-06-01,clothing_pattern:4,clothing_pattern,Plaid,0,31,0.0
+2015-06-01,clothing_pattern:5,clothing_pattern,Spotted,1,31,3.225806451612903
+2015-06-01,major_color:0,major_color,Black,10,27,37.03703703703704
+2015-06-01,major_color:1,major_color,Red,3,27,11.11111111111111
+2015-06-01,major_color:2,major_color,White,5,27,18.51851851851852
+2015-06-01,major_color:3,major_color,Blue,5,27,18.51851851851852
+2015-06-01,major_color:4,major_color,Gray,0,27,0.0
+2015-06-01,major_color:5,major_color,Yellow,2,27,7.407407407407407
+2015-06-01,major_color:6,major_color,More than 1 color,2,27,7.407407407407407
+2015-06-01,major_color:7,major_color,Brown,0,27,0.0
+2015-06-01,major_color:8,major_color,Green,0,27,0.0
+2015-06-01,major_color:9,major_color,Pink,0,27,0.0
+2015-06-01,major_color:10,major_color,Orange,0,27,0.0
+2015-06-01,major_color:11,major_color,Purple,0,27,0.0
+2015-06-01,major_color:12,major_color,Cyan,0,27,0.0
+2015-06-01,wearing_necktie:0,wearing_necktie,No,32,34,94.11764705882354
+2015-06-01,wearing_necktie:1,wearing_necktie,Yes,2,34,5.882352941176471
+2015-06-01,collar_presence:0,collar_presence,No,26,33,78.78787878787878
+2015-06-01,collar_presence:1,collar_presence,Yes,7,33,21.21212121212121
+2015-06-01,wearing_scarf:0,wearing_scarf,No,34,34,100.0
+2015-06-01,wearing_scarf:1,wearing_scarf,Yes,0,34,0.0
+2015-06-01,sleeve_length:0,sleeve_length,Short sleeve,8,31,25.806451612903224
+2015-06-01,sleeve_length:1,sleeve_length,Long sleeve,12,31,38.70967741935484
+2015-06-01,sleeve_length:2,sleeve_length,No sleeve,11,31,35.483870967741936
+2015-06-01,neckline_shape:0,neckline_shape,Round,12,28,42.857142857142854
+2015-06-01,neckline_shape:1,neckline_shape,Folded,8,28,28.571428571428573
+2015-06-01,neckline_shape:2,neckline_shape,V-shape,8,28,28.571428571428573
+2015-06-01,clothing_category:0,clothing_category,Dress,5,29,17.24137931034483
+2015-06-01,clothing_category:1,clothing_category,Outerwear,4,29,13.793103448275861
+2015-06-01,clothing_category:2,clothing_category,T-shirt,5,29,17.24137931034483
+2015-06-01,clothing_category:3,clothing_category,Suit,2,29,6.896551724137931
+2015-06-01,clothing_category:4,clothing_category,Shirt,6,29,20.689655172413794
+2015-06-01,clothing_category:5,clothing_category,Sweater,0,29,0.0
+2015-06-01,clothing_category:6,clothing_category,Tank top,7,29,24.137931034482758
+2015-06-01,wearing_jacket:0,wearing_jacket,No,26,33,78.78787878787878
+2015-06-01,wearing_jacket:1,wearing_jacket,Yes,7,33,21.21212121212121
+2015-06-01,wearing_hat:0,wearing_hat,No,34,34,100.0
+2015-06-01,wearing_hat:1,wearing_hat,Yes,0,34,0.0
+2015-06-01,wearing_glasses:0,wearing_glasses,No,30,34,88.23529411764706
+2015-06-01,wearing_glasses:1,wearing_glasses,Yes,4,34,11.764705882352942
+2015-06-01,multiple_layers:0,multiple_layers,One layer,22,33,66.66666666666667
+2015-06-01,multiple_layers:1,multiple_layers,Multiple layers,11,33,33.333333333333336
+2015-07-01,clothing_pattern:0,clothing_pattern,Solid,33,49,67.34693877551021
+2015-07-01,clothing_pattern:1,clothing_pattern,Striped,4,49,8.16326530612245
+2015-07-01,clothing_pattern:2,clothing_pattern,Graphics,9,49,18.367346938775512
+2015-07-01,clothing_pattern:3,clothing_pattern,Floral,1,49,2.0408163265306123
+2015-07-01,clothing_pattern:4,clothing_pattern,Plaid,2,49,4.081632653061225
+2015-07-01,clothing_pattern:5,clothing_pattern,Spotted,0,49,0.0
+2015-07-01,major_color:0,major_color,Black,12,45,26.666666666666668
+2015-07-01,major_color:1,major_color,Red,0,45,0.0
+2015-07-01,major_color:2,major_color,White,14,45,31.11111111111111
+2015-07-01,major_color:3,major_color,Blue,9,45,20.0
+2015-07-01,major_color:4,major_color,Gray,4,45,8.88888888888889
+2015-07-01,major_color:5,major_color,Yellow,1,45,2.2222222222222223
+2015-07-01,major_color:6,major_color,More than 1 color,0,45,0.0
+2015-07-01,major_color:7,major_color,Brown,1,45,2.2222222222222223
+2015-07-01,major_color:8,major_color,Green,0,45,0.0
+2015-07-01,major_color:9,major_color,Pink,1,45,2.2222222222222223
+2015-07-01,major_color:10,major_color,Orange,0,45,0.0
+2015-07-01,major_color:11,major_color,Purple,2,45,4.444444444444445
+2015-07-01,major_color:12,major_color,Cyan,1,45,2.2222222222222223
+2015-07-01,wearing_necktie:0,wearing_necktie,No,47,50,94.0
+2015-07-01,wearing_necktie:1,wearing_necktie,Yes,3,50,6.0
+2015-07-01,collar_presence:0,collar_presence,No,38,49,77.55102040816327
+2015-07-01,collar_presence:1,collar_presence,Yes,11,49,22.448979591836736
+2015-07-01,wearing_scarf:0,wearing_scarf,No,49,49,100.0
+2015-07-01,wearing_scarf:1,wearing_scarf,Yes,0,49,0.0
+2015-07-01,sleeve_length:0,sleeve_length,Short sleeve,23,43,53.48837209302326
+2015-07-01,sleeve_length:1,sleeve_length,Long sleeve,9,43,20.930232558139537
+2015-07-01,sleeve_length:2,sleeve_length,No sleeve,11,43,25.58139534883721
+2015-07-01,neckline_shape:0,neckline_shape,Round,27,46,58.69565217391305
+2015-07-01,neckline_shape:1,neckline_shape,Folded,13,46,28.26086956521739
+2015-07-01,neckline_shape:2,neckline_shape,V-shape,6,46,13.043478260869565
+2015-07-01,clothing_category:0,clothing_category,Dress,9,40,22.5
+2015-07-01,clothing_category:1,clothing_category,Outerwear,0,40,0.0
+2015-07-01,clothing_category:2,clothing_category,T-shirt,15,40,37.5
+2015-07-01,clothing_category:3,clothing_category,Suit,2,40,5.0
+2015-07-01,clothing_category:4,clothing_category,Shirt,8,40,20.0
+2015-07-01,clothing_category:5,clothing_category,Sweater,0,40,0.0
+2015-07-01,clothing_category:6,clothing_category,Tank top,6,40,15.0
+2015-07-01,wearing_jacket:0,wearing_jacket,No,43,49,87.75510204081633
+2015-07-01,wearing_jacket:1,wearing_jacket,Yes,6,49,12.244897959183673
+2015-07-01,wearing_hat:0,wearing_hat,No,38,49,77.55102040816327
+2015-07-01,wearing_hat:1,wearing_hat,Yes,11,49,22.448979591836736
+2015-07-01,wearing_glasses:0,wearing_glasses,No,40,49,81.63265306122449
+2015-07-01,wearing_glasses:1,wearing_glasses,Yes,9,49,18.367346938775512
+2015-07-01,multiple_layers:0,multiple_layers,One layer,40,49,81.63265306122449
+2015-07-01,multiple_layers:1,multiple_layers,Multiple layers,9,49,18.367346938775512
+2015-08-01,clothing_pattern:0,clothing_pattern,Solid,30,39,76.92307692307692
+2015-08-01,clothing_pattern:1,clothing_pattern,Striped,1,39,2.5641025641025643
+2015-08-01,clothing_pattern:2,clothing_pattern,Graphics,7,39,17.94871794871795
+2015-08-01,clothing_pattern:3,clothing_pattern,Floral,1,39,2.5641025641025643
+2015-08-01,clothing_pattern:4,clothing_pattern,Plaid,0,39,0.0
+2015-08-01,clothing_pattern:5,clothing_pattern,Spotted,0,39,0.0
+2015-08-01,major_color:0,major_color,Black,7,34,20.58823529411765
+2015-08-01,major_color:1,major_color,Red,0,34,0.0
+2015-08-01,major_color:2,major_color,White,19,34,55.88235294117647
+2015-08-01,major_color:3,major_color,Blue,1,34,2.9411764705882355
+2015-08-01,major_color:4,major_color,Gray,2,34,5.882352941176471
+2015-08-01,major_color:5,major_color,Yellow,1,34,2.9411764705882355
+2015-08-01,major_color:6,major_color,More than 1 color,0,34,0.0
+2015-08-01,major_color:7,major_color,Brown,3,34,8.823529411764707
+2015-08-01,major_color:8,major_color,Green,0,34,0.0
+2015-08-01,major_color:9,major_color,Pink,0,34,0.0
+2015-08-01,major_color:10,major_color,Orange,0,34,0.0
+2015-08-01,major_color:11,major_color,Purple,0,34,0.0
+2015-08-01,major_color:12,major_color,Cyan,1,34,2.9411764705882355
+2015-08-01,wearing_necktie:0,wearing_necktie,No,43,46,93.47826086956522
+2015-08-01,wearing_necktie:1,wearing_necktie,Yes,3,46,6.521739130434782
+2015-08-01,collar_presence:0,collar_presence,No,31,43,72.09302325581395
+2015-08-01,collar_presence:1,collar_presence,Yes,12,43,27.906976744186046
+2015-08-01,wearing_scarf:0,wearing_scarf,No,46,46,100.0
+2015-08-01,wearing_scarf:1,wearing_scarf,Yes,0,46,0.0
+2015-08-01,sleeve_length:0,sleeve_length,Short sleeve,21,42,50.0
+2015-08-01,sleeve_length:1,sleeve_length,Long sleeve,13,42,30.952380952380953
+2015-08-01,sleeve_length:2,sleeve_length,No sleeve,8,42,19.047619047619047
+2015-08-01,neckline_shape:0,neckline_shape,Round,21,40,52.5
+2015-08-01,neckline_shape:1,neckline_shape,Folded,12,40,30.0
+2015-08-01,neckline_shape:2,neckline_shape,V-shape,7,40,17.5
+2015-08-01,clothing_category:0,clothing_category,Dress,4,38,10.526315789473685
+2015-08-01,clothing_category:1,clothing_category,Outerwear,1,38,2.6315789473684212
+2015-08-01,clothing_category:2,clothing_category,T-shirt,14,38,36.8421052631579
+2015-08-01,clothing_category:3,clothing_category,Suit,3,38,7.894736842105263
+2015-08-01,clothing_category:4,clothing_category,Shirt,11,38,28.94736842105263
+2015-08-01,clothing_category:5,clothing_category,Sweater,1,38,2.6315789473684212
+2015-08-01,clothing_category:6,clothing_category,Tank top,4,38,10.526315789473685
+2015-08-01,wearing_jacket:0,wearing_jacket,No,41,45,91.11111111111111
+2015-08-01,wearing_jacket:1,wearing_jacket,Yes,4,45,8.88888888888889
+2015-08-01,wearing_hat:0,wearing_hat,No,37,46,80.43478260869566
+2015-08-01,wearing_hat:1,wearing_hat,Yes,9,46,19.565217391304348
+2015-08-01,wearing_glasses:0,wearing_glasses,No,38,46,82.6086956521739
+2015-08-01,wearing_glasses:1,wearing_glasses,Yes,8,46,17.391304347826086
+2015-08-01,multiple_layers:0,multiple_layers,One layer,36,44,81.81818181818181
+2015-08-01,multiple_layers:1,multiple_layers,Multiple layers,8,44,18.181818181818183
+2015-09-01,clothing_pattern:0,clothing_pattern,Solid,31,41,75.60975609756098
+2015-09-01,clothing_pattern:1,clothing_pattern,Striped,4,41,9.75609756097561
+2015-09-01,clothing_pattern:2,clothing_pattern,Graphics,4,41,9.75609756097561
+2015-09-01,clothing_pattern:3,clothing_pattern,Floral,2,41,4.878048780487805
+2015-09-01,clothing_pattern:4,clothing_pattern,Plaid,0,41,0.0
+2015-09-01,clothing_pattern:5,clothing_pattern,Spotted,0,41,0.0
+2015-09-01,major_color:0,major_color,Black,9,34,26.470588235294116
+2015-09-01,major_color:1,major_color,Red,0,34,0.0
+2015-09-01,major_color:2,major_color,White,7,34,20.58823529411765
+2015-09-01,major_color:3,major_color,Blue,5,34,14.705882352941176
+2015-09-01,major_color:4,major_color,Gray,3,34,8.823529411764707
+2015-09-01,major_color:5,major_color,Yellow,1,34,2.9411764705882355
+2015-09-01,major_color:6,major_color,More than 1 color,6,34,17.647058823529413
+2015-09-01,major_color:7,major_color,Brown,2,34,5.882352941176471
+2015-09-01,major_color:8,major_color,Green,1,34,2.9411764705882355
+2015-09-01,major_color:9,major_color,Pink,0,34,0.0
+2015-09-01,major_color:10,major_color,Orange,0,34,0.0
+2015-09-01,major_color:11,major_color,Purple,0,34,0.0
+2015-09-01,major_color:12,major_color,Cyan,0,34,0.0
+2015-09-01,wearing_necktie:0,wearing_necktie,No,38,43,88.37209302325581
+2015-09-01,wearing_necktie:1,wearing_necktie,Yes,5,43,11.627906976744185
+2015-09-01,collar_presence:0,collar_presence,No,27,41,65.85365853658537
+2015-09-01,collar_presence:1,collar_presence,Yes,14,41,34.146341463414636
+2015-09-01,wearing_scarf:0,wearing_scarf,No,43,44,97.72727272727273
+2015-09-01,wearing_scarf:1,wearing_scarf,Yes,1,44,2.272727272727273
+2015-09-01,sleeve_length:0,sleeve_length,Short sleeve,8,41,19.51219512195122
+2015-09-01,sleeve_length:1,sleeve_length,Long sleeve,19,41,46.34146341463415
+2015-09-01,sleeve_length:2,sleeve_length,No sleeve,14,41,34.146341463414636
+2015-09-01,neckline_shape:0,neckline_shape,Round,18,36,50.0
+2015-09-01,neckline_shape:1,neckline_shape,Folded,12,36,33.333333333333336
+2015-09-01,neckline_shape:2,neckline_shape,V-shape,6,36,16.666666666666668
+2015-09-01,clothing_category:0,clothing_category,Dress,7,33,21.21212121212121
+2015-09-01,clothing_category:1,clothing_category,Outerwear,4,33,12.121212121212121
+2015-09-01,clothing_category:2,clothing_category,T-shirt,5,33,15.151515151515152
+2015-09-01,clothing_category:3,clothing_category,Suit,4,33,12.121212121212121
+2015-09-01,clothing_category:4,clothing_category,Shirt,6,33,18.181818181818183
+2015-09-01,clothing_category:5,clothing_category,Sweater,0,33,0.0
+2015-09-01,clothing_category:6,clothing_category,Tank top,7,33,21.21212121212121
+2015-09-01,wearing_jacket:0,wearing_jacket,No,35,44,79.54545454545455
+2015-09-01,wearing_jacket:1,wearing_jacket,Yes,9,44,20.454545454545453
+2015-09-01,wearing_hat:0,wearing_hat,No,37,44,84.0909090909091
+2015-09-01,wearing_hat:1,wearing_hat,Yes,7,44,15.909090909090908
+2015-09-01,wearing_glasses:0,wearing_glasses,No,37,44,84.0909090909091
+2015-09-01,wearing_glasses:1,wearing_glasses,Yes,7,44,15.909090909090908
+2015-09-01,multiple_layers:0,multiple_layers,One layer,32,44,72.72727272727273
+2015-09-01,multiple_layers:1,multiple_layers,Multiple layers,12,44,27.272727272727273
+2015-10-01,clothing_pattern:0,clothing_pattern,Solid,31,39,79.48717948717949
+2015-10-01,clothing_pattern:1,clothing_pattern,Striped,0,39,0.0
+2015-10-01,clothing_pattern:2,clothing_pattern,Graphics,7,39,17.94871794871795
+2015-10-01,clothing_pattern:3,clothing_pattern,Floral,0,39,0.0
+2015-10-01,clothing_pattern:4,clothing_pattern,Plaid,1,39,2.5641025641025643
+2015-10-01,clothing_pattern:5,clothing_pattern,Spotted,0,39,0.0
+2015-10-01,major_color:0,major_color,Black,13,41,31.70731707317073
+2015-10-01,major_color:1,major_color,Red,2,41,4.878048780487805
+2015-10-01,major_color:2,major_color,White,4,41,9.75609756097561
+2015-10-01,major_color:3,major_color,Blue,7,41,17.073170731707318
+2015-10-01,major_color:4,major_color,Gray,3,41,7.317073170731708
+2015-10-01,major_color:5,major_color,Yellow,1,41,2.4390243902439024
+2015-10-01,major_color:6,major_color,More than 1 color,5,41,12.195121951219512
+2015-10-01,major_color:7,major_color,Brown,0,41,0.0
+2015-10-01,major_color:8,major_color,Green,3,41,7.317073170731708
+2015-10-01,major_color:9,major_color,Pink,1,41,2.4390243902439024
+2015-10-01,major_color:10,major_color,Orange,2,41,4.878048780487805
+2015-10-01,major_color:11,major_color,Purple,0,41,0.0
+2015-10-01,major_color:12,major_color,Cyan,0,41,0.0
+2015-10-01,wearing_necktie:0,wearing_necktie,No,44,45,97.77777777777777
+2015-10-01,wearing_necktie:1,wearing_necktie,Yes,1,45,2.2222222222222223
+2015-10-01,collar_presence:0,collar_presence,No,37,43,86.04651162790698
+2015-10-01,collar_presence:1,collar_presence,Yes,6,43,13.953488372093023
+2015-10-01,wearing_scarf:0,wearing_scarf,No,45,45,100.0
+2015-10-01,wearing_scarf:1,wearing_scarf,Yes,0,45,0.0
+2015-10-01,sleeve_length:0,sleeve_length,Short sleeve,14,43,32.55813953488372
+2015-10-01,sleeve_length:1,sleeve_length,Long sleeve,24,43,55.81395348837209
+2015-10-01,sleeve_length:2,sleeve_length,No sleeve,5,43,11.627906976744185
+2015-10-01,neckline_shape:0,neckline_shape,Round,23,37,62.16216216216216
+2015-10-01,neckline_shape:1,neckline_shape,Folded,10,37,27.027027027027028
+2015-10-01,neckline_shape:2,neckline_shape,V-shape,4,37,10.81081081081081
+2015-10-01,clothing_category:0,clothing_category,Dress,3,34,8.823529411764707
+2015-10-01,clothing_category:1,clothing_category,Outerwear,6,34,17.647058823529413
+2015-10-01,clothing_category:2,clothing_category,T-shirt,12,34,35.294117647058826
+2015-10-01,clothing_category:3,clothing_category,Suit,2,34,5.882352941176471
+2015-10-01,clothing_category:4,clothing_category,Shirt,3,34,8.823529411764707
+2015-10-01,clothing_category:5,clothing_category,Sweater,5,34,14.705882352941176
+2015-10-01,clothing_category:6,clothing_category,Tank top,3,34,8.823529411764707
+2015-10-01,wearing_jacket:0,wearing_jacket,No,33,44,75.0
+2015-10-01,wearing_jacket:1,wearing_jacket,Yes,11,44,25.0
+2015-10-01,wearing_hat:0,wearing_hat,No,44,45,97.77777777777777
+2015-10-01,wearing_hat:1,wearing_hat,Yes,1,45,2.2222222222222223
+2015-10-01,wearing_glasses:0,wearing_glasses,No,36,43,83.72093023255815
+2015-10-01,wearing_glasses:1,wearing_glasses,Yes,7,43,16.27906976744186
+2015-10-01,multiple_layers:0,multiple_layers,One layer,31,44,70.45454545454545
+2015-10-01,multiple_layers:1,multiple_layers,Multiple layers,13,44,29.545454545454547
+2015-11-01,clothing_pattern:0,clothing_pattern,Solid,32,40,80.0
+2015-11-01,clothing_pattern:1,clothing_pattern,Striped,0,40,0.0
+2015-11-01,clothing_pattern:2,clothing_pattern,Graphics,4,40,10.0
+2015-11-01,clothing_pattern:3,clothing_pattern,Floral,1,40,2.5
+2015-11-01,clothing_pattern:4,clothing_pattern,Plaid,1,40,2.5
+2015-11-01,clothing_pattern:5,clothing_pattern,Spotted,2,40,5.0
+2015-11-01,major_color:0,major_color,Black,18,40,45.0
+2015-11-01,major_color:1,major_color,Red,3,40,7.5
+2015-11-01,major_color:2,major_color,White,6,40,15.0
+2015-11-01,major_color:3,major_color,Blue,3,40,7.5
+2015-11-01,major_color:4,major_color,Gray,6,40,15.0
+2015-11-01,major_color:5,major_color,Yellow,0,40,0.0
+2015-11-01,major_color:6,major_color,More than 1 color,2,40,5.0
+2015-11-01,major_color:7,major_color,Brown,0,40,0.0
+2015-11-01,major_color:8,major_color,Green,1,40,2.5
+2015-11-01,major_color:9,major_color,Pink,0,40,0.0
+2015-11-01,major_color:10,major_color,Orange,0,40,0.0
+2015-11-01,major_color:11,major_color,Purple,1,40,2.5
+2015-11-01,major_color:12,major_color,Cyan,0,40,0.0
+2015-11-01,wearing_necktie:0,wearing_necktie,No,47,48,97.91666666666667
+2015-11-01,wearing_necktie:1,wearing_necktie,Yes,1,48,2.0833333333333335
+2015-11-01,collar_presence:0,collar_presence,No,31,41,75.60975609756098
+2015-11-01,collar_presence:1,collar_presence,Yes,10,41,24.390243902439025
+2015-11-01,wearing_scarf:0,wearing_scarf,No,44,48,91.66666666666667
+2015-11-01,wearing_scarf:1,wearing_scarf,Yes,4,48,8.333333333333334
+2015-11-01,sleeve_length:0,sleeve_length,Short sleeve,9,42,21.428571428571427
+2015-11-01,sleeve_length:1,sleeve_length,Long sleeve,22,42,52.38095238095238
+2015-11-01,sleeve_length:2,sleeve_length,No sleeve,11,42,26.19047619047619
+2015-11-01,neckline_shape:0,neckline_shape,Round,18,34,52.94117647058823
+2015-11-01,neckline_shape:1,neckline_shape,Folded,10,34,29.41176470588235
+2015-11-01,neckline_shape:2,neckline_shape,V-shape,6,34,17.647058823529413
+2015-11-01,clothing_category:0,clothing_category,Dress,6,37,16.216216216216218
+2015-11-01,clothing_category:1,clothing_category,Outerwear,9,37,24.324324324324323
+2015-11-01,clothing_category:2,clothing_category,T-shirt,8,37,21.62162162162162
+2015-11-01,clothing_category:3,clothing_category,Suit,2,37,5.405405405405405
+2015-11-01,clothing_category:4,clothing_category,Shirt,6,37,16.216216216216218
+2015-11-01,clothing_category:5,clothing_category,Sweater,1,37,2.7027027027027026
+2015-11-01,clothing_category:6,clothing_category,Tank top,5,37,13.513513513513514
+2015-11-01,wearing_jacket:0,wearing_jacket,No,35,46,76.08695652173913
+2015-11-01,wearing_jacket:1,wearing_jacket,Yes,11,46,23.91304347826087
+2015-11-01,wearing_hat:0,wearing_hat,No,41,46,89.1304347826087
+2015-11-01,wearing_hat:1,wearing_hat,Yes,5,46,10.869565217391305
+2015-11-01,wearing_glasses:0,wearing_glasses,No,41,47,87.23404255319149
+2015-11-01,wearing_glasses:1,wearing_glasses,Yes,6,47,12.76595744680851
+2015-11-01,multiple_layers:0,multiple_layers,One layer,34,48,70.83333333333333
+2015-11-01,multiple_layers:1,multiple_layers,Multiple layers,14,48,29.166666666666668
+2015-12-01,clothing_pattern:0,clothing_pattern,Solid,34,42,80.95238095238095
+2015-12-01,clothing_pattern:1,clothing_pattern,Striped,0,42,0.0
+2015-12-01,clothing_pattern:2,clothing_pattern,Graphics,7,42,16.666666666666668
+2015-12-01,clothing_pattern:3,clothing_pattern,Floral,0,42,0.0
+2015-12-01,clothing_pattern:4,clothing_pattern,Plaid,1,42,2.380952380952381
+2015-12-01,clothing_pattern:5,clothing_pattern,Spotted,0,42,0.0
+2015-12-01,major_color:0,major_color,Black,21,42,50.0
+2015-12-01,major_color:1,major_color,Red,1,42,2.380952380952381
+2015-12-01,major_color:2,major_color,White,4,42,9.523809523809524
+2015-12-01,major_color:3,major_color,Blue,7,42,16.666666666666668
+2015-12-01,major_color:4,major_color,Gray,3,42,7.142857142857143
+2015-12-01,major_color:5,major_color,Yellow,0,42,0.0
+2015-12-01,major_color:6,major_color,More than 1 color,2,42,4.761904761904762
+2015-12-01,major_color:7,major_color,Brown,1,42,2.380952380952381
+2015-12-01,major_color:8,major_color,Green,1,42,2.380952380952381
+2015-12-01,major_color:9,major_color,Pink,2,42,4.761904761904762
+2015-12-01,major_color:10,major_color,Orange,0,42,0.0
+2015-12-01,major_color:11,major_color,Purple,0,42,0.0
+2015-12-01,major_color:12,major_color,Cyan,0,42,0.0
+2015-12-01,wearing_necktie:0,wearing_necktie,No,45,47,95.74468085106383
+2015-12-01,wearing_necktie:1,wearing_necktie,Yes,2,47,4.25531914893617
+2015-12-01,collar_presence:0,collar_presence,No,30,41,73.17073170731707
+2015-12-01,collar_presence:1,collar_presence,Yes,11,41,26.829268292682926
+2015-12-01,wearing_scarf:0,wearing_scarf,No,40,45,88.88888888888889
+2015-12-01,wearing_scarf:1,wearing_scarf,Yes,5,45,11.11111111111111
+2015-12-01,sleeve_length:0,sleeve_length,Short sleeve,6,42,14.285714285714286
+2015-12-01,sleeve_length:1,sleeve_length,Long sleeve,33,42,78.57142857142857
+2015-12-01,sleeve_length:2,sleeve_length,No sleeve,3,42,7.142857142857143
+2015-12-01,neckline_shape:0,neckline_shape,Round,16,33,48.484848484848484
+2015-12-01,neckline_shape:1,neckline_shape,Folded,15,33,45.45454545454545
+2015-12-01,neckline_shape:2,neckline_shape,V-shape,2,33,6.0606060606060606
+2015-12-01,clothing_category:0,clothing_category,Dress,2,31,6.451612903225806
+2015-12-01,clothing_category:1,clothing_category,Outerwear,18,31,58.064516129032256
+2015-12-01,clothing_category:2,clothing_category,T-shirt,3,31,9.67741935483871
+2015-12-01,clothing_category:3,clothing_category,Suit,3,31,9.67741935483871
+2015-12-01,clothing_category:4,clothing_category,Shirt,5,31,16.129032258064516
+2015-12-01,clothing_category:5,clothing_category,Sweater,0,31,0.0
+2015-12-01,clothing_category:6,clothing_category,Tank top,0,31,0.0
+2015-12-01,wearing_jacket:0,wearing_jacket,No,21,46,45.65217391304348
+2015-12-01,wearing_jacket:1,wearing_jacket,Yes,25,46,54.34782608695652
+2015-12-01,wearing_hat:0,wearing_hat,No,40,49,81.63265306122449
+2015-12-01,wearing_hat:1,wearing_hat,Yes,9,49,18.367346938775512
+2015-12-01,wearing_glasses:0,wearing_glasses,No,42,48,87.5
+2015-12-01,wearing_glasses:1,wearing_glasses,Yes,6,48,12.5
+2015-12-01,multiple_layers:0,multiple_layers,One layer,20,47,42.5531914893617
+2015-12-01,multiple_layers:1,multiple_layers,Multiple layers,27,47,57.4468085106383

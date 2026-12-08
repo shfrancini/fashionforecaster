@@ -1,0 +1,21 @@
+{
+  "validation_targets": "2018-01\u20132020-12",
+  "test_targets": "2021-01\u20132026-01",
+  "context_lag_months": 2,
+  "feature_counts": {
+    "history": 16,
+    "cross_source": 222,
+    "context": 282
+  },
+  "selection": "Four validation tuning origins per candidate, then full-validation family selection; no test-based tuning",
+  "target": "Future change in this source-specific measurement",
+  "shared_features": "103 source-aware signals at origin minus two months, excluding own target; missing source months remain unavailable with flags",
+  "macro_features": [
+    "unemployment_pct",
+    "inflation_yoy_pct",
+    "us_policy_uncertainty",
+    "trade_policy_uncertainty",
+    "geopolitical_risk"
+  ],
+  "limitations": "Retrospective normalized Trends exports and revised macro data, not archived real-time inputs. No causal effect or calibrated interval. Independent category forecasts need not sum to 100."
+}

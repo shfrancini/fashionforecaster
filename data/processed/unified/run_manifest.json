@@ -1,0 +1,121 @@
+{
+  "artifact_type": "saved_forecasting_snapshot",
+  "signal_count": 57,
+  "observations": 5863,
+  "cohorts": [
+    "us_directions",
+    "us_hemlines",
+    "us_denim",
+    "combined_outfits"
+  ],
+  "input_sources": [
+    {
+      "file": "data/raw/unified/couture.csv",
+      "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/couture.csv",
+      "bytes": 2984,
+      "sha256": "6eb4525fd3081f85e45ff617e9b8f3180e75101061afd9b754c41cdfb9e2bd75",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/unified/discount_fashion.csv",
+      "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/discount_fashion.csv",
+      "bytes": 2993,
+      "sha256": "060b1571f12e25c2175f69540b78d791154a2c8c6581428cae5defab9b74d0a2",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/unified/fast_fashion.csv",
+      "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/fast_fashion.csv",
+      "bytes": 2876,
+      "sha256": "4f0fb8318e47231b42102d3bced66a9a46c4b97b942d22e521051f44b222dcfd",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/unified/luxury_fashion.csv",
+      "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/luxury_fashion.csv",
+      "bytes": 2869,
+      "sha256": "2f626bca8984e08c97dbe8785cb7f0196a4cdb983ad83d56ba53e2e063f13f1c",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/unified/secondhand_fashion.csv",
+      "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/secondhand_fashion.csv",
+      "bytes": 2764,
+      "sha256": "be8e569b127706a27e1ee124d5ed3d7394a7f044ecd13ed766d6b09b59679d20",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/unified/sustainable_fashion.csv",
+      "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/sustainable_fashion.csv",
+      "bytes": 2778,
+      "sha256": "dafed32f0d80976b87b01c98b1d13048b60317ea240504854c0c745fe56bd5d3",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/unified/trend_data_with_clothing_2004.csv",
+      "url": "https://raw.githubusercontent.com/cdube89128/DATA-607/b6b51d6d23e277d0bfac3b3247da0691f69bc66c/Final_Project/trend_data_with_clothing_2004.csv",
+      "bytes": 34473,
+      "sha256": "4bf81c482cc0855a5c2f83e3817183270a5c2fe30098338f7640b55a30af3ec2",
+      "verification": "Publisher export and documented query settings; collection not independently repeated."
+    },
+    {
+      "file": "data/raw/google_trends/skinny_jeans_us_google_trends.csv",
+      "sha256": "17605617e69efbe3c5bf4cdeb01ac8e9f48079c228f20845fbdf5d34c0e5e929",
+      "verification": "User-supplied US Google Trends export; collection process not independently verified."
+    },
+    {
+      "file": "data/processed/us_styles/observations.csv",
+      "sha256": "83c083175a7e025ffd516d551d4bfef6f7964c56540f05c9c97c7f281cd37069",
+      "verification": "StreetStyle-27K US city sample",
+      "source": "https://csex57.github.io/f2019/clothing/raw_data/final_city_info.json"
+    },
+    {
+      "file": "data/processed/broad_styles/observations.csv",
+      "sha256": "447fd9e758053c5726cf78fbc92e2bc7ba66672f200bd1e07e8f8d49a4a4ee2f",
+      "verification": "GeoStyle Barcelona Flickr",
+      "source": "https://geostyle.cs.cornell.edu/static/data/barcaflickr_metadata.pkl"
+    },
+    {
+      "file": "data/processed/macro_monthly.csv",
+      "sha256": "62c05d155c64ab9108521067a9020fdfdf1ee46dab78a4bf2fd0d578eb36c432",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    },
+    {
+      "file": "data/processed/us_styles/audit.json",
+      "sha256": "827baaf6be8f920bb552c114485c952a7a97bd42606cb3eb4cf412bf778e1b79",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    },
+    {
+      "file": "data/processed/us_styles/macro.json",
+      "sha256": "424bc21ed9db6281cf62716083e0a7004730afdd9684ccb6f04727da0a073770",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    },
+    {
+      "file": "data/processed/us_styles/observations.json",
+      "sha256": "dff2449e523b3fe73897299b905dea27548ba0dcb968cb4a68d32db6a9de8b31",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    },
+    {
+      "file": "data/processed/broad_styles/audit.json",
+      "sha256": "56c8067d5041f64dae65e15fe6dad6b7a8ce1545cd141d868250b25233798210",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    },
+    {
+      "file": "data/processed/broad_styles/macro.json",
+      "sha256": "defb3411f619b0468c147e989cd7f8ded90479d9e24faca8046dc4faedee1576",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    },
+    {
+      "file": "data/processed/broad_styles/observations.json",
+      "sha256": "2c24274adf718336eb741a36ff5f48503651e917fbfd6673f6b6c02c5a43897f",
+      "verification": "Included aggregate input snapshot used by the forecasting pipeline."
+    }
+  ],
+  "shared_predictor_counts": {
+    "us_directions": 103,
+    "us_hemlines": 103,
+    "us_denim": 103,
+    "combined_outfits": 57
+  },
+  "payload_sha256": "85a23327d1dec849bd090f709e8e484b797518c9505e6c8d1003c553be136232"
+}

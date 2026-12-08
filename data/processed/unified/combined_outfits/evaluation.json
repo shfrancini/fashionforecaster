@@ -1,0 +1,18 @@
+{
+  "validation_targets": "2016-01\u20132016-12",
+  "test_targets": "2017-01\u20132018-05",
+  "context_lag_months": 2,
+  "feature_counts": {
+    "history": 56,
+    "cross_source": 170,
+    "context": 354
+  },
+  "selection": "Four validation tuning origins per candidate, then full-validation family selection; no test-based tuning",
+  "target": "Future change in this source-specific measurement",
+  "shared_features": "103 source-aware signals at origin minus two months, excluding own target; missing source months remain unavailable with flags",
+  "macro_features": [
+    "global_policy_uncertainty",
+    "geopolitical_risk"
+  ],
+  "limitations": "Retrospective normalized Trends exports and revised macro data, not archived real-time inputs. No causal effect or calibrated interval. Independent category forecasts need not sum to 100."
+}

@@ -1,0 +1,27 @@
+{
+  "model": "qwen3-4b",
+  "provider": "llamacpp",
+  "fine_tuned": false,
+  "style_id": "us_denim:skinny_jeans",
+  "question": "Explain the skinny-jeans outlook briefly using the supplied measurements.",
+  "sources": [
+    "unified-us_denim:skinny_jeans-movement",
+    "unified-us_denim:skinny_jeans-1-context",
+    "unified-us_denim:skinny_jeans-1-context-assessment",
+    "unified-us_denim-scope"
+  ],
+  "answer": {
+    "abstained": false,
+    "paragraphs": [
+      {
+        "text": "The outlook for skinny jeans in the US is projected to decline by 1.87 index points to 20.13 in December 2026, based on a 1-month forecast. This is an unscored prediction, and the change is within the model\u2019s historical mean absolute error. The data shows no significant monthly change in search interest, with 5.1% of observations at zero, indicating possible low search volume.",
+        "sources": [
+          "unified-us_denim:skinny_jeans-movement",
+          "unified-us_denim:skinny_jeans-1-context",
+          "unified-us_denim:skinny_jeans-1-context-assessment",
+          "unified-us_denim-scope"
+        ]
+      }
+    ]
+  }
+}

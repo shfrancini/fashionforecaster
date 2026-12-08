@@ -1,0 +1,62 @@
+{
+  "1": {
+    "ridge:history": {
+      "param": 100,
+      "validation_MAE": 2.2537350176927844
+    },
+    "boosted_tree:history": {
+      "param": 15,
+      "validation_MAE": 2.2822748257478302
+    },
+    "primary_history": "ridge:history",
+    "ridge:cross_source": {
+      "param": 10,
+      "validation_MAE": 2.5184187394536925
+    },
+    "boosted_tree:cross_source": {
+      "param": 15,
+      "validation_MAE": 2.296947228588932
+    },
+    "primary_cross_source": "boosted_tree:cross_source",
+    "ridge:context": {
+      "param": 10,
+      "validation_MAE": 3.7071682456994544
+    },
+    "boosted_tree:context": {
+      "param": 7,
+      "validation_MAE": 2.354572204991951
+    },
+    "primary_context": "boosted_tree:context",
+    "reference_baseline": "last_observation"
+  },
+  "3": {
+    "ridge:history": {
+      "param": 100,
+      "validation_MAE": 2.6389983427213863
+    },
+    "boosted_tree:history": {
+      "param": 7,
+      "validation_MAE": 2.9662743362378587
+    },
+    "primary_history": "ridge:history",
+    "ridge:cross_source": {
+      "param": 100,
+      "validation_MAE": 3.1173033873054075
+    },
+    "boosted_tree:cross_source": {
+      "param": 7,
+      "validation_MAE": 3.156863166246185
+    },
+    "primary_cross_source": "ridge:cross_source",
+    "ridge:context": {
+      "param": 100,
+      "validation_MAE": 4.166523012144297
+    },
+    "boosted_tree:context": {
+      "param": 7,
+      "validation_MAE": 3.525492813646741
+    },
+    "primary_context": "boosted_tree:context",
+    "reference_baseline": "seasonal_naive"
+  }
+}

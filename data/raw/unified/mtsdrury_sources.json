@@ -1,0 +1,32 @@
+[
+  {
+    "file": "couture.csv",
+    "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/couture.csv",
+    "bytes": 2984
+  },
+  {
+    "file": "discount_fashion.csv",
+    "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/discount_fashion.csv",
+    "bytes": 2993
+  },
+  {
+    "file": "fast_fashion.csv",
+    "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/fast_fashion.csv",
+    "bytes": 2876
+  },
+  {
+    "file": "luxury_fashion.csv",
+    "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/luxury_fashion.csv",
+    "bytes": 2869
+  },
+  {
+    "file": "secondhand_fashion.csv",
+    "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/secondhand_fashion.csv",
+    "bytes": 2764
+  },
+  {
+    "file": "sustainable_fashion.csv",
+    "url": "https://raw.githubusercontent.com/mtsdrury/fashion-demand-forecast/1e320a0144b0386cc457dd96ceea61f046ab357b/data/raw/google_trends/sustainable_fashion.csv",
+    "bytes": 2778
+  }
+]

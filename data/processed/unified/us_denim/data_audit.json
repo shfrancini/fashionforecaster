@@ -1,0 +1,41 @@
+{
+  "study_id": "us_denim",
+  "collection": "US skinny-jeans searches",
+  "location": "United States",
+  "n_person_instances": null,
+  "n_months": 275,
+  "first_month": "2004-01-01",
+  "last_month": "2026-11-01",
+  "definitions": [
+    {
+      "id": "us_denim:skinny_jeans",
+      "attribute": "denim",
+      "category": "Skinny Jeans",
+      "weight": 1.0,
+      "cohort": "us_denim",
+      "unit": "index points",
+      "measurement": "search",
+      "location": "United States",
+      "zero_fraction": 0.05090909090909091,
+      "censored_fraction": 0.0
+    }
+  ],
+  "measurement": "Google Trends relative search index, not outfit prevalence, absolute volume or sales. Independently exported requests have different scaling.",
+  "context_names": {
+    "unemployment_pct": "US unemployment",
+    "inflation_yoy_pct": "US inflation",
+    "us_policy_uncertainty": "US economic policy uncertainty",
+    "trade_policy_uncertainty": "US trade policy uncertainty",
+    "geopolitical_risk": "Global geopolitical risk"
+  },
+  "validation_start": "2018-01-01",
+  "validation_end": "2020-12-01",
+  "test_start": "2021-01-01",
+  "original_research": "https://trends.google.com/trends/",
+  "limits": [
+    "Final export month excluded conservatively for downloaded exports; user export excludes current/incomplete December 2026.",
+    "Historical exports normalized over their full collection windows; retrospective validation, not archived real-time Trends vintages.",
+    "Reported <1 values represented by 0.5; censored fractions retained. Zeros can reflect insufficient search volume.",
+    "Source exports are attributed public academic/project mirrors; collection not independently repeated."
+  ]
+}

@@ -1,0 +1,9 @@
+cohort,horizon,method,batch_size,warmups,repeats,median_ms,p95_ms
+us_directions,1,boosted_tree:context,1,5,50,0.3073540028708521,0.3460270527284592
+us_directions,3,boosted_tree:context,1,5,50,0.30306249755085446,0.3405209507036488
+us_hemlines,1,boosted_tree:context,1,5,50,0.30210399927455,0.3605355974286793
+us_hemlines,3,boosted_tree:context,1,5,50,0.31641700115869753,0.39325654688582284
+us_denim,1,boosted_tree:context,1,5,50,0.30960450021666475,0.4329660008806968
+us_denim,3,boosted_tree:context,1,5,50,0.31304200092563406,0.3804421525273938
+combined_outfits,1,boosted_tree:context,1,5,50,0.30772900208830833,0.35358125023776665
+combined_outfits,3,boosted_tree:context,1,5,50,0.30464600058621727,0.38824199618829874
