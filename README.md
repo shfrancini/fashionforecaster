@@ -47,6 +47,6 @@ Solo project by Scarlett Francini. External data, models, and AI assistance: [AT
 | `notebooks/` | Reserved for exploration notebooks; this project uses Python scripts |
 | `videos/` | Required product demo and technical walkthrough recordings |
 | `tests/` | Numerical, temporal, conversation, and interface checks |
-| `docs/` | Methods, evaluation, and self-assessment evidence pointers |
+| `docs/` | Methods and evaluation |
 
 Installation, reproduction, and test commands: [SETUP.md](SETUP.md).
