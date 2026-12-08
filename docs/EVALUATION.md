@@ -28,6 +28,20 @@ Selected world-context models versus the validation-selected simple reference, o
 
 All eight methods and matching target counts: [matched comparisons](../data/processed/unified/supplementary/matched_comparisons.csv). Tuning candidates and validation errors: `data/processed/unified/<group>/validation_trials.csv`. Two Ridge strengths and two tree sizes use the same four tuning origins; full validation chooses the family.
 
+## Expanded Ridge tuning
+
+A supplementary validation experiment compares alpha=1, 10, and 100 within Ridge, holding the data, feature set, horizon, preprocessing, sample weights, and four forecast origins fixed. It covers 4 groups × 2 horizons × 3 input sets = 24 comparisons, with 72 configuration results. Lowest validation MAE selects the winner within each comparison. Test outcomes are not scored or used for selection.
+
+Example: US fashion-direction searches, one-month horizon, history inputs. MAE is in search-index points.
+
+| Ridge alpha | Validation MAE | RMSE | Predictions | Lowest MAE |
+|---|---|---|---|---|
+| 1 | 3.678769 | 6.529553 | 24 | No |
+| 10 | 3.628327 | 6.413056 | 24 | No |
+| 100 | 3.440224 | 6.013389 | 24 | Yes |
+
+[All measured configurations](../data/processed/unified/supplementary/expanded_ridge_tuning.csv) and [per-target predictions](../data/processed/unified/supplementary/expanded_ridge_predictions.csv). Reproduce with `python src/tune_unified.py`. This experiment was added after earlier test inspection; it is not a new untouched evaluation. It does not replace the saved models, selections, or demo forecasts. A hash manifest verifies those artifacts remain unchanged.
+
 ## Failure analysis
 
 For US-direction one-month forecasts, large observed changes have MAE 12.440 over 128 predictions, versus 2.562 over 238 other predictions. The threshold is the 90th percentile of pre-validation monthly changes. Lagged inputs have difficulty anticipating abrupt reversals.

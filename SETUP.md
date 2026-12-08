@@ -32,9 +32,12 @@ The included aggregate photo snapshots and raw search/macro snapshots are suffic
 python src/prepare_unified.py
 python src/fit_unified.py
 python src/analyze_unified.py
+python src/tune_unified.py
 ```
 
 Training rebuilds all four active target groups, model selections, forecasts, assessments, and relationship checks. It can take substantially longer than launching the app. Analysis writes `docs/EVALUATION.md`, its figure, and CSV tables under `data/processed/unified/supplementary/` without changing the selected models.
+
+`tune_unified.py` separately compares three Ridge strengths (1, 10, 100) on matching validation targets. It writes the expanded tuning tables and updates the evaluation report. It leaves the saved models and demo forecasts unchanged. Run it after training to refresh its artifact hashes.
 
 Search models retain their recorded 103-signal predictor matrix, including separate source measurements. The combined-photo models use the 57-signal matrix. These predictor catalogs are recorded in `catalog.json` and each saved model’s `shared_ids`; the app always exposes 57 forecast targets. See [methods](docs/METHODS.md).
 

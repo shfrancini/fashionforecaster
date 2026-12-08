@@ -15,6 +15,7 @@ import matplotlib.pyplot as plt
 from threadpoolctl import threadpool_limits
 from fit_unified import ROOT, OUT, shared_matrix, feature_rows, fit_at
 from metrics import score
+from tune_unified import report as tuning_report
 
 DEST = OUT / "supplementary"
 
@@ -324,7 +325,8 @@ def main():
             ("direction", "Direction %"),
         ],
     )
-    report += "\n\nAll eight methods and matching target counts: [matched comparisons](../data/processed/unified/supplementary/matched_comparisons.csv). Tuning candidates and validation errors: `data/processed/unified/<group>/validation_trials.csv`. Two Ridge strengths and two tree sizes use the same four tuning origins; full validation chooses the family.\n\n## Failure analysis\n\n"
+    report += "\n\nAll eight methods and matching target counts: [matched comparisons](../data/processed/unified/supplementary/matched_comparisons.csv). Tuning candidates and validation errors: `data/processed/unified/<group>/validation_trials.csv`. Two Ridge strengths and two tree sizes use the same four tuning origins; full validation chooses the family.\n\n"
+    report += tuning_report() + "## Failure analysis\n\n"
     report += f"For US-direction one-month forecasts, large observed changes have MAE {large['MAE']:.3f} over {large['n']} predictions, versus {other['MAE']:.3f} over {other['n']} other predictions. The threshold is the 90th percentile of pre-validation monthly changes. Lagged inputs have difficulty anticipating abrupt reversals.\n\n"
     report += f"The largest one-month US-direction miss is {failure['style_id']} in {failure['target'][:7]}: current {failure['current']:.1f}, prediction {failure['prediction']:.2f}, actual {failure['actual']:.1f}, absolute error {failure['abs_error']:.2f}. It predicted the wrong direction. This does not identify a cause for the movement.\n\n"
     report += "Every group and horizon: [error partitions](../data/processed/unified/supplementary/error_partitions.csv) and [largest errors](../data/processed/unified/supplementary/largest_errors.csv). These residual summaries are unweighted per prediction.\n\n## Controlled ablation\n\nCalendar features and world indicators are switched independently in a 2×2 design. Ridge alpha=100, shared-fashion inputs, preprocessing, target dates, and expanding fits remain fixed. Results use all US-direction validation targets. This is an exploratory diagnostic, not an additional untouched test or a basis for replacing selected models.\n\n"

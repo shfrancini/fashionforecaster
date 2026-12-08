@@ -24,6 +24,8 @@ Each source has fixed chronological validation and test boundaries in its audit.
 
 MAE is average absolute error, RMSE emphasizes larger misses, and direction accuracy compares rising/falling/flat changes. Cohort scores use the source’s definition weights. Per-style MAE and cohort-weighted MAE are different quantities. World-context comparisons hold the family, horizon, target dates, and shared-fashion inputs fixed.
 
+The supplementary `tune_unified.py` experiment compares three Ridge strengths (1, 10, 100) at the same four validation origins for each group, horizon, and input set. It records all scores and per-target predictions, selecting the lowest validation MAE within the experiment. Added after earlier test inspection, it does not replace the saved deployment settings or provide a new untouched test. Model-family comparisons, hyperparameter tuning, and calendar/context ablation are distinct experiments.
+
 ## Relationships and chat
 
 Relationship analysis reports raw correlation, seasonally adjusted monthly-change correlation, direction consistency in two time halves, circular-shift tests, and Benjamini–Hochberg correction. Historical browser questions recompute supported comparisons using only observations and completed forecast targets through the selected origin. The full-study ranking is hidden in historical replay.
