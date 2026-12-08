@@ -1,5 +1,7 @@
 # Fashion Forecaster
 
+An expandable research tool for forecasting fashion measurements and testing whether economic and geopolitical indicators improve predictions.
+
 ## What it Does
 
 Fashion Forecaster is an expandable research tool that tests whether earlier fashion measurements and economic/geopolitical indicators improve one- and three-month forecasts. It includes 11 US Google Trends histories and 46 clothing features pooled from StreetStyle-27K and GeoStyle label counts. Users can explore history, replay saved forecasts from earlier dates, reveal recorded outcomes, compare models with simple references, and ask questions grounded in the selected evidence. Search indexes and photo percentages retain distinct units.
@@ -17,8 +19,10 @@ Open http://127.0.0.1:8786/. Charts and calculated chat answers work immediately
 
 ## Video Links
 
-- [Product demo](https://youtu.be/YkMm920ZHXM)
+- [Product demo — 4:49](videos/ML_Francini.mp4) ([YouTube](https://youtu.be/YkMm920ZHXM))
 - Technical walkthrough: link pending.
+
+The product demo is included in `videos/`. The separate 5–10 minute technical walkthrough is still pending.
 
 ## Evaluation
 
@@ -40,6 +44,8 @@ Solo project by Scarlett Francini. External data, models, and AI assistance: [AT
 | `web/` | Interface and saved numerical evidence |
 | `data/` | Source snapshots, provenance, predictions, and evaluation tables |
 | `models/` | Fitted forecasting pipelines and local LLM configuration |
+| `notebooks/` | Reserved for exploration notebooks; this project uses Python scripts |
+| `videos/` | Required product demo and technical walkthrough recordings |
 | `tests/` | Numerical, temporal, conversation, and interface checks |
 | `docs/` | Methods, evaluation, and self-assessment evidence pointers |
 

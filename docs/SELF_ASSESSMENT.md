@@ -38,7 +38,8 @@ Check these documentation items now:
 Wait before checking:
 
 - README Video Links: demo link exists; add the technical walkthrough link first.
-- Demo length/content: verify the final uploaded duration against the course’s required limit and confirm no code is shown.
+- Repository recordings: `videos/ML_Francini.mp4` contains the 4:49 demo; add the actual technical walkthrough and its README link. Both recordings must be in the repository.
+- Demo content: duration is verified at 4:49 (within 3–5 minutes); review the final recording to confirm its non-specialist presentation and that no code is shown.
 - Technical walkthrough: finish it, check the required duration, and show code, methods, integration, and results.
 - Self-assessment submitted: complete the official editable DOCX and submit it.
 - Reflection: write your own answers in that DOCX.

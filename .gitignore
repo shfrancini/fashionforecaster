@@ -10,5 +10,3 @@ node_modules/
 .local_runtime/
 data/raw/style_expansion/
 *.log
-*.mp4
-*.mov

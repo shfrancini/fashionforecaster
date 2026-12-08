@@ -1,6 +1,6 @@
 # Attribution
 
-ChatGPT/Codex assisted with implementation, tests, documentation, and interface design. File-level comments identify AI-assisted code. Scarlett Francini directed the project scope and design. Forecasts and statistics are calculated from the included data. The local Qwen3 model uses prompting without fine-tuning.
+ChatGPT/Codex generated and revised the Python and browser implementation, automated tests, documentation, and interface design under Scarlett Francini’s direction. File-level comments identify AI-assisted code. Forecasts and statistics are calculated from the included data; Qwen3 explanations use prompting without fine-tuning. The presentation logo was created with OpenAI image generation.
 
 ## Data
 
