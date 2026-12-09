@@ -4,7 +4,7 @@ An expandable research tool for forecasting fashion measurements and testing whe
 
 ## What it Does
 
-Fashion Forecaster is an expandable research tool that tests whether earlier fashion measurements and economic/geopolitical indicators improve one- and three-month forecasts. It includes 11 US Google Trends histories and 46 clothing features pooled from StreetStyle-27K and GeoStyle label counts. Users can explore history, replay saved forecasts from earlier dates, reveal recorded outcomes, compare models with simple references, and ask questions grounded in the selected evidence. Search indexes and photo percentages retain distinct units.
+Fashion Forecaster asks whether economic and geopolitical conditions help predict fashion changes beyond what a style's own history already tells us. Establishing this matters before using those indicators to inform trend research or planning. The project connects to [GeoStyle (ICCV 2019)](https://geostyle.cs.cornell.edu/), which supplies clothing-attribute data, and [Knowledge Enhanced Neural Fashion Trend Forecasting (ICMR 2020)](https://arxiv.org/abs/2005.03297), which motivates investigating contextual information. This expandable research tool tests one- and three-month forecasts using 11 US Google Trends histories and 46 clothing features pooled from StreetStyle-27K and GeoStyle label counts. Users can replay historical forecasts, reveal recorded outcomes, compare models with simple references, and ask questions grounded in the evidence. Search indexes and photo percentages retain distinct units. Methods and the relationship to prior research are detailed in [docs/METHODS.md](docs/METHODS.md).
 
 ## Quick Start
 
