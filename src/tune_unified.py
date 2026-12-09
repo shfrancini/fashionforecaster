@@ -1,5 +1,5 @@
 # AI-assisted implementation; see ATTRIBUTION.md.
-"""Validate three Ridge strengths without replacing the recorded demo models."""
+"""Validate three Ridge strengths."""
 import hashlib
 import json
 
